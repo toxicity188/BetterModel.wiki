@@ -100,6 +100,15 @@ Vector3f wpos = bone.hitBoxPosition(); //Gets bone's world relative position.
 Location finalLocation = entity.getLocation().add(wpos.x, wpos.y, wpos.z) //Final bone's world position = base entity's location + bone's position
 ```
 
+### Gets bone's currently played animation
+```java
+EntityTracker tracker = EntityTrackerRegistry.registry(entity).tracker("model"); //Gets tracker from registry.
+if (tracker == null) return; //Null check.
+RenderedBone bone = tracker.bone("bone_name") //Searches bone by it's raw name.
+if (bone == null) return; //Null check.
+RenderedBone.RunningAnimation runningAnimation = bone.runningAnimation();
+```
+
 ### Hide/Show some model tracker
 ```java
 EntityTracker tracker = EntityTrackerRegistry.registry(entity).tracker("model"); //Gets tracker from registry.
@@ -123,3 +132,14 @@ public void spawn(CreateTrackerEvent event) {
 }
 ```
 
+### Removes some tracker
+```java
+EntityTracker tracker = EntityTrackerRegistry.registry(entity).tracker("model"); //Gets tracker from registry.
+if (tracker == null) return; //Null check.
+tracker.close();
+```
+
+### Removes all tracker of some entity.
+```java
+EntityTrackerRegistry.registry(entity).close();
+```
