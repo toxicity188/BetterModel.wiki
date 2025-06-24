@@ -115,7 +115,7 @@ BetterModel.limb("steve") //Gets model first
 ```java
 @EventHandler
 public void spawn(CreateTrackerEvent event) {
-    event.tracker().getPipeline().viewFilter(player -> !player.isAfk())
+    event.tracker().getPipeline().viewFilter(player -> !player.isAfk()) //Prevents sending animation packet when player is AFK
 }
 ```
 
