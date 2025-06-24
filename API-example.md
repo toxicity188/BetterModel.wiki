@@ -139,7 +139,7 @@ if (tracker == null) return; //Null check.
 tracker.close();
 ```
 
-### Removes all tracker of some entity.
+### Removes all tracker of some entity
 ```java
 EntityTrackerRegistry.registry(entity).close();
 ```
