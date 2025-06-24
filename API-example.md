@@ -46,7 +46,7 @@ You can also follow my [MythicMobs support](https://github.com/toxicity188/Bette
 ```
 ### Gets some model or limb
 ```java
-BetterModel.model("steve"); //A model file in BetterModel/models (for general model with textures)
+BetterModel.model("demon_knight"); //A model file in BetterModel/models (for general model with textures)
 BetterModel.limb("steve"); //A model file in BetterModel/players (for player model with no textures)
 ```
 
