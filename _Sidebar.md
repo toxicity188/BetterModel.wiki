@@ -11,3 +11,6 @@
 
 ### Home
 - [FAQ](https://github.com/toxicity188/BetterModel/wiki/FAQ)
+
+### API
+- [API example](https://github.com/toxicity188/BetterModel/wiki/API-example)
