@@ -8,6 +8,19 @@ To use BetterModel's API, you have to know about BM's architecture.
 3. **Renderer** - A renderer of blueprint (model, limb)
 4. **Tracker** - A tracker of renderer (entity, dummy) 
 
+### Repository
+![Maven Central Version](https://img.shields.io/maven-central/v/io.github.toxicity188/BetterModel)  
+I published BM's API at maven central.
+```kotlin
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    compileOnly("io.github.toxicity188:BetterModel:VERSION")
+}
+```
+
 ### API Tester plugin
 You can always see my test plugin at [here](https://github.com/toxicity188/BetterModel/blob/master/test-plugin/src/main/java/kr/toxicity/model/test/RollTester.java).  
 You can also follow my [MythicMobs support](https://github.com/toxicity188/BetterModel/tree/master/core/src/main/kotlin/kr/toxicity/model/compatibility/mythicmobs/mechanic) to refer how BM's API is work.
