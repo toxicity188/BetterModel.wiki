@@ -109,4 +109,13 @@ BetterModel.limb("steve") //Gets model first
     .flatMap(r -> r.animation("roll")) //Flat map to optional animation
     .map(BlueprintAnimation::length) //Gets animation's length second
     .orElse(0F) //Null value
-````
+```
+
+### Add view/spawn/hide filter
+```java
+@EventHandler
+public void spawn(CreateTrackerEvent event) {
+    event.tracker().getPipeline().viewFilter(player -> !player.isAfk())
+}
+```
+
