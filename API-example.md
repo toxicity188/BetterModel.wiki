@@ -54,6 +54,10 @@ Also, you can create some model to dummy.
 DummyTracker tracker = BetterModel.model("demon_knight")
     .map(r -> r.create(location)) //Creates some dummy tracker to this location.
     .orElse(null);
+
+DummyTracker skinTracker = BetterModel.limb("steve")
+    .map(r -> r.create(location, player)) //Creates some dummy tracker to this location and player's skin profile.
+    .orElse(null);
 ```
 
 ### Gets entity tracker's registry
