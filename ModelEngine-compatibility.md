@@ -13,3 +13,5 @@ Since there are many features shared with MEG, I strongly suggest you to refer b
 - Very lightweight source code
 - Folia support
 - Only approximately 10%~50% traffic consumption compared with MEG
+
+You can refer my report about network cost of two plugin in [here](https://github.com/toxicity188/BetterModel/wiki/Report-about-network-cost-about-two-model-plugin-(ModelEngine,-BetterModel)).
