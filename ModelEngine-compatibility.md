@@ -12,3 +12,4 @@ Since there are many features shared with MEG, I strongly suggest you to refer b
 - Improved version compatibility
 - Very lightweight source code
 - Folia support
+- Only approximately 10%~50% traffic consumption compared with MEG
