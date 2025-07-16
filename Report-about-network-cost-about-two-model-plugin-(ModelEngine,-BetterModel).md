@@ -176,17 +176,17 @@ But It shows low packet usage than ModelEngine in all of animation.
 }
 ```
 And 90 of seconds of summary is 3,769kb of data, and 338 of rotation packet. (=4,107kb)  
-You can see that BetterModel only consumes 32.05% size of packet compared with ModelEngine.
+You can see that BetterModel only consumes **32.05%** size of packet compared with ModelEngine.
 
 ### Conclusion
-**ModelEngine**
+**ModelEngine**  
 Packet usage is stable but consistently high.  
 For example, idle animations generate almost the same amount of traffic as walk animations.  
 
 Frustum culling appears inefficient.  
 It reacts to the player's yaw, but fails to properly account for pitch, leading to unnecessary network traffic even when models are not visible.  
 
-**BetterModel**
+**BetterModel**  
 Packet usage is lower and more dynamic.  
 Idle animations produce less than half the traffic compared to walk animations.  
 
