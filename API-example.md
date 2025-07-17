@@ -6,7 +6,7 @@ To use BetterModel's API, you have to know about BM's architecture.
 1. **Raw data** - raw data of model file (like .bbmodel)
 2. **Blueprint** - converted data to Minecraft's model file
 3. **Renderer** - A renderer of blueprint (model, limb) -> Creates render pipeline (a tree of model bone)
-4. **Tracker** - A tracker of renderer (entity, dummy) 
+4. **Tracker** - A tracker of renderer (entity, dummy) -> Schedules render pipeline and sync with world or entity.
 
 ### Repository
 ![Maven Central Version](https://img.shields.io/maven-central/v/io.github.toxicity188/BetterModel)  
