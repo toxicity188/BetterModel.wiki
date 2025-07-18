@@ -141,7 +141,7 @@ EntityTrackerRegistry.registry(entity).close();
 
 ### Update some tracker's display data
 ```java
-DummyTracker tracker = BetterModel.model("demon_knight")
+EntityTracker tracker = BetterModel.model("demon_knight")
     .map(r -> r.create(entity, TrackerModifier.DEFAULT, t -> {
         t.update(TrackerUpdateAction.tint(rgb)); //Tint
         t.update(TrackerUpdateAction.brightness(15, 15)); //Brightness
