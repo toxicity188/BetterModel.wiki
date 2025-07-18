@@ -58,7 +58,8 @@ DummyTracker skinTracker = BetterModel.limb("steve")
 ### Gets entity tracker's registry
 ```java
 EntityTrackerRegistry.registry(uuid); //Gets registry from some uuid
-EntityTrackerRegistry.registry(entity); //Gets or creates registry from some entity
+EntityTrackerRegistry.registry(entity); //Gets or creates registry from some entity if entity has model data.
+EntityTrackerRegistry.getOrCreate(entity); //Gets or creates registry from some entity.
 ``` 
 
 ### Checks some entity is hitbox entity
