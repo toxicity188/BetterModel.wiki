@@ -148,7 +148,7 @@ EntityTracker tracker = BetterModel.model("demon_knight")
     }))
     .orElse(null);
 if (tracker != null) {
-    t.update(TrackerUpdateAction.brightness(15, 15)); //Brightness
-    t.update(TrackerUpdateAction.billboard(Display.Billboard.CENTER), BonePredicate.TRUE); //Billboard with bone predicate
+    tracker.update(TrackerUpdateAction.brightness(15, 15)); //Brightness
+    tracker.update(TrackerUpdateAction.billboard(Display.Billboard.CENTER), BonePredicate.TRUE); //Billboard with bone predicate
 }
 ```
