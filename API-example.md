@@ -144,6 +144,7 @@ EntityTrackerRegistry.registry(entity).close();
 EntityTracker tracker = BetterModel.model("demon_knight")
     .map(r -> r.create(entity, TrackerModifier.DEFAULT, t -> {
         t.update(TrackerUpdateAction.tint(rgb)); //Tint
+        t.update(TrackerUpdateAction.enchant(true)); //Enchant
     }))
     .orElse(null);
 if (tracker != null) {
