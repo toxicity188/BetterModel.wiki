@@ -144,11 +144,11 @@ EntityTrackerRegistry.registry(entity).close();
 EntityTracker tracker = BetterModel.model("demon_knight")
     .map(r -> r.create(entity, TrackerModifier.DEFAULT, t -> {
         t.update(TrackerUpdateAction.tint(rgb)); //Tint
-        t.update(TrackerUpdateAction.enchant(true)); //Enchant
+        t.update(TrackerUpdateAction.enchant(true), bone -> true); //Enchant with predicate
     }))
     .orElse(null);
 if (tracker != null) {
     t.update(TrackerUpdateAction.brightness(15, 15)); //Brightness
-    t.update(TrackerUpdateAction.billboard(Display.Billboard.CENTER)); //Billboard
+    t.update(TrackerUpdateAction.billboard(Display.Billboard.CENTER), BonePredicate.TRUE); //Billboard with bone predicate
 }
 ```
