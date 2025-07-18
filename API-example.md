@@ -81,36 +81,40 @@ tracker.animate("animation_name", AnimationModifier.DEFAULT_WITH_PLAY_ONCE, () -
 
 ### Gets bone
 ```java
-EntityTracker tracker = EntityTrackerRegistry.registry(entity).tracker("model"); //Gets tracker from registry.
-if (tracker == null) return; //Null check.
-RenderedBone bone = tracker.bone("bone_name") //Searches bone by it's raw name.
+Optional.of(EntityTrackerRegistry.registry(entity)) //Gets tracker from registry.
+    .map(reg -> reg.tracker("model")) //Gets tracker by it's name
+    .map(tracker -> tracker.bone("bone_name") //Searches bone by it's raw name.
+    .orElse(null);
 ```
 
 ### Gets bone's world position
 ```java
-EntityTracker tracker = EntityTrackerRegistry.registry(entity).tracker("model"); //Gets tracker from registry.
-if (tracker == null) return; //Null check.
-RenderedBone bone = tracker.bone("bone_name") //Searches bone by it's raw name.
-if (bone == null) return; //Null check.
-Vector3f wpos = bone.hitBoxPosition(); //Gets bone's world relative position.
+Vector3f wpos = Optional.of(EntityTrackerRegistry.registry(entity)) //Gets tracker from registry.
+    .map(reg -> reg.tracker("model")) //Gets tracker by it's name
+    .map(tracker -> tracker.bone("bone_name") //Searches bone by it's raw name.
+    .map(bone -> bone.hitBoxPosition()) //Gets bone's world relative position.
+    .orElse(null);
+if (wpos == null) return;
 Location finalLocation = entity.getLocation().add(wpos.x, wpos.y, wpos.z) //Final bone's world position = base entity's location + bone's position
 ```
 
 ### Gets bone's currently played animation
 ```java
-EntityTracker tracker = EntityTrackerRegistry.registry(entity).tracker("model"); //Gets tracker from registry.
-if (tracker == null) return; //Null check.
-RenderedBone bone = tracker.bone("bone_name") //Searches bone by it's raw name.
-if (bone == null) return; //Null check.
-RenderedBone.RunningAnimation runningAnimation = bone.runningAnimation();
+RunningAnimation runningAnimation = Optional.of(EntityTrackerRegistry.registry(entity)) //Gets tracker from registry.
+    .map(reg -> reg.tracker("model")) //Gets tracker by it's name
+    .map(tracker -> tracker.bone("bone_name") //Searches bone by it's raw name.
+    .map(bone -> bone.runningAnimation()) //Gets running animation.
+    .orElse(null);
 ```
 
 ### Hide/Show some model tracker
 ```java
-EntityTracker tracker = EntityTrackerRegistry.registry(entity).tracker("model"); //Gets tracker from registry.
-if (tracker == null) return; //Null check.
-boolean hideSuccess = tracker.hide(player); //Hide
-boolean showSuccess = tracker.show(player); //Show
+Optional.of(EntityTrackerRegistry.registry(entity)) //Gets tracker from registry.
+    .map(reg -> reg.tracker("model")) //Gets tracker by it's name
+    .ifPresent(tracker -> {
+        boolean hideSuccess = tracker.hide(player); //Hide
+        boolean showSuccess = tracker.show(player); //Show
+    });
 ```
 ### Gets animation's length
 ```java
@@ -130,14 +134,15 @@ public void spawn(CreateTrackerEvent event) {
 
 ### Removes some tracker
 ```java
-EntityTracker tracker = EntityTrackerRegistry.registry(entity).tracker("model"); //Gets tracker from registry.
-if (tracker == null) return; //Null check.
-tracker.close();
+Optional.of(EntityTrackerRegistry.registry(entity)) //Gets tracker from registry.
+    .map(reg -> reg.tracker("model")) //Gets tracker by it's name
+    .ifPresent(Tracker::close);
 ```
 
 ### Removes all tracker of some entity
 ```java
-EntityTrackerRegistry.registry(entity).close();
+EntityTrackerRegistry registry = EntityTrackerRegistry.registry(entity);
+if (registry != null) registry.close();
 ```
 
 ### Update some tracker's display data
