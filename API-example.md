@@ -72,10 +72,11 @@ if (entity instanceof HitBox hitbox) {
 
 ### Runs animation
 ```java
-EntityTracker tracker = EntityTrackerRegistry.registry(entity).tracker("model"); //Gets tracker from registry.
-if (tracker == null) return; //Null check.
-tracker.animate("animation_name", AnimationModifier.DEFAULT_WITH_PLAY_ONCE, () -> { 
-    //Do stuff when this animation is being removed.
+Optional.of(EntityTrackerRegistry.registry(entity)) //Gets tracker from registry.
+    .map(reg -> reg.tracker("model")) //Gets tracker by it's name
+    .ifPresent(tracker -> tracker.animate("animation_name", AnimationModifier.DEFAULT_WITH_PLAY_ONCE, () -> { 
+        //Do stuff when this animation is being removed.
+    });
 });
 ```
 
