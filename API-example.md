@@ -93,7 +93,7 @@ Optional.of(EntityTrackerRegistry.registry(entity)) //Gets tracker from registry
 Vector3f wpos = Optional.of(EntityTrackerRegistry.registry(entity)) //Gets tracker from registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
     .map(tracker -> tracker.bone("bone_name") //Searches bone by it's raw name.
-    .map(bone -> bone.hitBoxPosition()) //Gets bone's world relative position.
+    .map(HitBoxSource::hitBoxPosition) //Gets bone's world relative position.
     .orElse(null);
 if (wpos == null) return;
 Location finalLocation = entity.getLocation().add(wpos.x, wpos.y, wpos.z) //Final bone's world position = base entity's location + bone's position
@@ -104,7 +104,7 @@ Location finalLocation = entity.getLocation().add(wpos.x, wpos.y, wpos.z) //Fina
 RunningAnimation runningAnimation = Optional.of(EntityTrackerRegistry.registry(entity)) //Gets tracker from registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
     .map(tracker -> tracker.bone("bone_name") //Searches bone by it's raw name.
-    .map(bone -> bone.runningAnimation()) //Gets running animation.
+    .map(RenderedBone::runningAnimation) //Gets running animation.
     .orElse(null);
 ```
 
