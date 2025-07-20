@@ -15,6 +15,7 @@ As i mentioned [before](https://github.com/toxicity188/BetterModel/wiki/ModelEng
 - mountmodel
 - dismountmodel
 - dismountallmodel
+- bodyrotation
 
 ### Targeters
 - modelpart
