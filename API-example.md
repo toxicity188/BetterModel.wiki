@@ -57,9 +57,8 @@ DummyTracker skinTracker = BetterModel.limb("steve")
 
 ### Gets entity tracker's registry
 ```java
-EntityTrackerRegistry.registry(uuid); //Gets registry from some uuid
-EntityTrackerRegistry.registry(entity); //Gets registry from some entity if entity has model data.
-EntityTrackerRegistry.getOrCreate(entity); //Gets or creates registry from some entity.
+BetterModel.registry(uuid); //Gets optional registry from some uuid
+BetterModel.registry(entity); //Gets optional registry from some entity if entity has model data.
 ``` 
 
 ### Checks some entity is hitbox entity
@@ -72,7 +71,7 @@ if (entity instanceof HitBox hitbox) {
 
 ### Runs animation
 ```java
-Optional.of(EntityTrackerRegistry.registry(entity)) //Gets tracker from registry.
+BetterModel.registry(entity) //Gets tracker from registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
     .ifPresent(tracker -> tracker.animate("animation_name", AnimationModifier.DEFAULT_WITH_PLAY_ONCE, () -> { 
         //Do stuff when this animation is being removed.
@@ -82,7 +81,7 @@ Optional.of(EntityTrackerRegistry.registry(entity)) //Gets tracker from registry
 
 ### Gets bone
 ```java
-Optional.of(EntityTrackerRegistry.registry(entity)) //Gets tracker from registry.
+RenderedBone bone = BetterModel.registry(entity) //Gets tracker from registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
     .map(tracker -> tracker.bone("bone_name")) //Searches bone by it's raw name.
     .orElse(null);
@@ -90,7 +89,7 @@ Optional.of(EntityTrackerRegistry.registry(entity)) //Gets tracker from registry
 
 ### Gets bone's world position
 ```java
-Vector3f wpos = Optional.of(EntityTrackerRegistry.registry(entity)) //Gets tracker from registry.
+Vector3f wpos = BetterModel.registry(entity) //Gets tracker from registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
     .map(tracker -> tracker.bone("bone_name")) //Searches bone by it's raw name.
     .map(HitBoxSource::hitBoxPosition) //Gets bone's world relative position.
@@ -101,7 +100,7 @@ Location finalLocation = entity.getLocation().add(wpos.x, wpos.y, wpos.z) //Fina
 
 ### Gets bone's currently played animation
 ```java
-RunningAnimation runningAnimation = Optional.of(EntityTrackerRegistry.registry(entity)) //Gets tracker from registry.
+RunningAnimation runningAnimation = BetterModel.registry(entity) //Gets tracker from registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
     .map(tracker -> tracker.bone("bone_name")) //Searches bone by it's raw name.
     .map(RenderedBone::runningAnimation) //Gets running animation.
@@ -110,7 +109,7 @@ RunningAnimation runningAnimation = Optional.of(EntityTrackerRegistry.registry(e
 
 ### Hide/Show some model tracker
 ```java
-Optional.of(EntityTrackerRegistry.registry(entity)) //Gets tracker from registry.
+BetterModel.registry(entity) //Gets tracker from registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
     .ifPresent(tracker -> {
         boolean hideSuccess = tracker.hide(player); //Hide
@@ -135,15 +134,14 @@ public void spawn(CreateTrackerEvent event) {
 
 ### Removes some tracker
 ```java
-Optional.of(EntityTrackerRegistry.registry(entity)) //Gets tracker from registry.
+BetterModel.registry(entity) //Gets tracker from registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
     .ifPresent(Tracker::close);
 ```
 
 ### Removes all tracker of some entity
 ```java
-EntityTrackerRegistry registry = EntityTrackerRegistry.registry(entity);
-if (registry != null) registry.close();
+BetterModel.registry(entity).ifPresent(EntityTrackerRegistry::close);
 ```
 
 ### Update some tracker's display data
