@@ -40,7 +40,7 @@ EntityTracker tracker = BetterModel.model("demon_knight")
 ```
 ```java
 EntityTracker tracker = BetterModel.model("demon_knight")
-    .map(r -> r.create(entity, TrackerModifier.DEFAULT, t -> t.tint(0x0026FF))) //Creates entity tracker with pre-spawn task.
+    .map(r -> r.create(entity, TrackerModifier.DEFAULT, t -> t.update(TrackerUpdateAction.tint(0x0026FF)))) //Creates entity tracker with pre-spawn task.
     .orElse(null);
 ```
 Also, you can create some model to dummy.
