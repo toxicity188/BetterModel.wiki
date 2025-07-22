@@ -71,7 +71,7 @@ if (entity instanceof HitBox hitbox) {
 
 ### Runs animation
 ```java
-BetterModel.registry(entity) //Gets tracker from registry.
+BetterModel.registry(entity) //Gets tracker registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
     .ifPresent(tracker -> tracker.animate("animation_name", AnimationModifier.DEFAULT_WITH_PLAY_ONCE, () -> { 
         //Do stuff when this animation is being removed.
@@ -81,7 +81,7 @@ BetterModel.registry(entity) //Gets tracker from registry.
 
 ### Gets bone
 ```java
-RenderedBone bone = BetterModel.registry(entity) //Gets tracker from registry.
+RenderedBone bone = BetterModel.registry(entity) //Gets tracker registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
     .map(tracker -> tracker.bone("bone_name")) //Searches bone by it's raw name.
     .orElse(null);
@@ -89,7 +89,7 @@ RenderedBone bone = BetterModel.registry(entity) //Gets tracker from registry.
 
 ### Gets bone's world position
 ```java
-Vector3f wpos = BetterModel.registry(entity) //Gets tracker from registry.
+Vector3f wpos = BetterModel.registry(entity) //Gets tracker registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
     .map(tracker -> tracker.bone("bone_name")) //Searches bone by it's raw name.
     .map(HitBoxSource::hitBoxPosition) //Gets bone's world relative position.
@@ -100,7 +100,7 @@ Location finalLocation = entity.getLocation().add(wpos.x, wpos.y, wpos.z) //Fina
 
 ### Gets bone's currently played animation
 ```java
-RunningAnimation runningAnimation = BetterModel.registry(entity) //Gets tracker from registry.
+RunningAnimation runningAnimation = BetterModel.registry(entity) //Gets tracker registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
     .map(tracker -> tracker.bone("bone_name")) //Searches bone by it's raw name.
     .map(RenderedBone::runningAnimation) //Gets running animation.
@@ -109,7 +109,7 @@ RunningAnimation runningAnimation = BetterModel.registry(entity) //Gets tracker 
 
 ### Hide/Show some model tracker
 ```java
-BetterModel.registry(entity) //Gets tracker from registry.
+BetterModel.registry(entity) //Gets tracker registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
     .ifPresent(tracker -> {
         boolean hideSuccess = tracker.hide(player); //Hide
@@ -134,7 +134,7 @@ public void spawn(CreateTrackerEvent event) {
 
 ### Removes some tracker
 ```java
-BetterModel.registry(entity) //Gets tracker from registry.
+BetterModel.registry(entity) //Gets tracker registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
     .ifPresent(Tracker::close);
 ```
