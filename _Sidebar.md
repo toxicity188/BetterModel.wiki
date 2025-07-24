@@ -9,8 +9,9 @@
 ### Compatibility (MythicMobs)
 - [Script](https://github.com/toxicity188/BetterModel/wiki/MythicMobs-Script-Compatibility)
 
-### Home
-- [FAQ](https://github.com/toxicity188/BetterModel/wiki/FAQ)
+### FAQ
+- [General FAQ](https://github.com/toxicity188/BetterModel/wiki/FAQ)
+- [Merge with external resources](https://github.com/toxicity188/BetterModel/wiki/Merge-with-external-resources)
 
 ### API
 - [API example](https://github.com/toxicity188/BetterModel/wiki/API-example)
