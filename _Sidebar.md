@@ -15,4 +15,3 @@
 
 ### API
 - [API example](https://github.com/toxicity188/BetterModel/wiki/API-example)
-- [Merge with external resources](https://github.com/toxicity188/BetterModel/wiki/Merge-with-external-resources)
