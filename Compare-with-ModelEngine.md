@@ -14,5 +14,6 @@ Since there are many features shared with MEG, I strongly suggest you to refer b
 - Folia support
 - More accurate and stable quality of animation
 - Only approximately 30%~50% network consumption compared with MEG
+- Math animation support
 
 You can refer my report about network cost about two plugin in [here](https://github.com/toxicity188/BetterModel/wiki/Report-about-network-cost-about-two-model-plugin-(ModelEngine,-BetterModel)).
