@@ -16,7 +16,7 @@ There are some built-in animation to run automatically.
 ![](https://github.com/user-attachments/assets/e4187e22-2754-4188-878f-3df9f5eb7144)  
 If you complete your animation, you can test your animation by this command.
 ```
-/bm test <model> <animation
+/bm test <model> <animation>
 ```
 ![](https://github.com/user-attachments/assets/7aa70b41-bd43-4fc4-ab44-6363fde8f236)
 
