@@ -5,7 +5,6 @@ you can download BlockBench [here](https://www.blockbench.net/downloads).
 > **Tip**  
 > Since we follow BlockBench modeling, you should check [how to modeling and animating](https://www.blockbench.net/wiki/guides/bedrock-modeling).
 ## Create your own model project
-* * *
 ![](https://github.com/user-attachments/assets/d183a96a-b644-4be4-af52-3f2fb5e06ead)  
 ![](https://github.com/user-attachments/assets/711cb24f-7fba-4687-8ee3-a54195835388)  
 * * *
@@ -18,7 +17,6 @@ You can create your own model by using **Cube**.
 > 💡 If your client version is **1.21.4 or more**, cube with any rotation can be rendered.
 
 ## Create model bone
-* * *
 ![](https://github.com/user-attachments/assets/53dfce65-edea-412f-b770-33782885800f)  
 * * *
 Model bone means **some group of cube**.
