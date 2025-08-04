@@ -42,7 +42,7 @@ right item (pri)
 ## Run your animation
 You can easily run your animation to execute this command.
 ```
-/bm player <limb> <animation>
+/bm play <limb> <animation>
 ```
 * * *
 ![](https://github.com/user-attachments/assets/f16c9cf3-27e2-4476-88e6-a1ca642dcc63)
