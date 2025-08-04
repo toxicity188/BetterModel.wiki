@@ -1,39 +1,60 @@
-### General configuration
-We uses config.yml to configure BetterModel.
+## General configuration
+We uses **config.yml** to configure BetterModel.
 ```yaml
+#toggles debug option.
 debug:
+  #hitbox
   hitbox: false
+  #exception
   exception: false
+  #pack
+  pack: false
+  #tracker
+  tracker: false
+#toggle BetterModel's feature you want
 module:
+  #general entity model
   model: true
+  #player model
   player-animation: true
+#toggle resource pack generation
+pack:
+  #generates modern resource pack (>=1.21.4)
+  generate-modern-model: true
+  #generates legacy resource pack (<1.21.3)
+  generate-legacy-model: true
+#toggles metrics in bStats (https://bstats.org/plugin/bukkit/BetterModel/24237)
 metrics: true
+#enables sight-trace culling
 sight-trace: true
+#target item material about resource pack
 item: leather_horse_armor
+#max distance about sending an animation packet
 max-sight: -1
+#min distance about sending an animation packet
 min-sight: 5
-lock-on-play-animation: true
+#resource pack namespace
 namespace: "bettermodel"
-pack-type: folder #folder, zip
+#resource pack type (folder, zip)
+pack-type: zip
+#resoruce pack location
 build-folder-location: BetterModel/build
-disable-generating-legacy-models: false
+#toggle following mob's invisibility
 follow-mob-invisibility: true
+#default frame time of animated texture
 animated-texture-frame-time: 10
-create-pack-mcmeta: true
+#toggles using Purpur afk (https://purpurmc.org/)
 use-purpur-afk: true
+#toggles version update announcement
+version-check: true
+#default mount controller (walk, fly)
+default-mount-controller: walk
+#keyframe insertion tick time
+lerp-frame-time: 5
+#toggles canceling player hotbar swap if target player is disguised or in player animation
+cancel-player-model-inventory: false
+#delay of applying hiding player entity
+player-hide-delay: 3
+#packet bundling size
+packet-bundling-size: 16
 ```
-- **debug** - toggles debug option.
-- **module** - toggles plugin features.
-- **metrics** - toggles should BetterModel send your server's info at [bStats](https://bstats.org/plugin/bukkit/BetterModel/24237).
-- **sight-trace** - toggles entity culling by player sight.
-- **item** - this item type will be used as model.
-- **max-sight** - any model animation will not be sent when player is out of this range.
-- **min-sight** - any model animation will always be sent when player is in this range.
-- **lock-on-play-animation** - base entity's rotation will be ignored when external animation is on play.
-- **pack-type** - generated pack type (folder, zip)
-- **build-folder-location** - generated pack location
-- **disable-generating-legacy-models** - should BetterModel not generate legacy client's resource pack. (<=1.21.3)
-- **follow-mob-invisibility** - should model will be invisible when base entity is invisible.
-- **animated-texture-frame-time** - frametime of animated texture.
-- **create-pack-mcmeta** - should generate pack.mcmeta in generated resource pack.
-- **use-purpur-afk** - toggles entity culling by afk when server platform is [Purpur](https://purpurmc.org/)
