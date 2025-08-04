@@ -12,7 +12,7 @@
 #### Compatibility (MythicMobs)
 - [Script](https://github.com/toxicity188/BetterModel/wiki/MythicMobs-Script-Compatibility)
 
-#### FAQ
+## FAQ
 - [General FAQ](https://github.com/toxicity188/BetterModel/wiki/FAQ)
 - [Merge with external resources](https://github.com/toxicity188/BetterModel/wiki/Merge-with-external-resources)
 
