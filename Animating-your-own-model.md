@@ -12,6 +12,11 @@ There are some built-in animation to run automatically.
 - walk_fly
 - jump
 
+### Math animation
+![](https://github.com/user-attachments/assets/60c30fee-e117-49c9-b9f5-112b579696ac)  
+![](https://github.com/user-attachments/assets/fb4959c1-c9d4-4d7f-84df-f34ce18a2c03)  
+You can put a math-expression in your keyframe by using [Molang](https://learn.microsoft.com/en-us/minecraft/creator/reference/content/molangreference/?view=minecraft-bedrock-stable).
+
 ### Testing animation
 ![](https://github.com/user-attachments/assets/e4187e22-2754-4188-878f-3df9f5eb7144)  
 If you complete your animation, you can test your animation by this command.
