@@ -1,0 +1,49 @@
+## Model with player's own skin
+![](https://github.com/user-attachments/assets/42005349-ff21-4471-8f05-4800468da40f)
+* * *
+As you can see, BetterModel supports **player model with player's own skin without textures**.
+
+> ### ⚠️Caution  
+> ViaVersion is not supported in <=1.21.3 server/client and >=1.21.4 server/client.  
+> Shaderspack compatibility is provided only **>=1.21.4 client**.
+
+## Make your animation
+* **Step 1**. Go to plugins/BetterModel/**players** folder
+* * *
+![](https://github.com/user-attachments/assets/07009428-8dbd-44de-a0ca-c1dbbed879c1)
+* * *
+* **Step 2**. Open **steve.bbmodel** with BlockBench.
+* * *
+![](https://github.com/user-attachments/assets/16c52791-1d94-47e5-9586-6fcc30f97e0c)  
+![](https://github.com/user-attachments/assets/88b21e3e-3b0e-4c1c-8163-e33090bff5f4)
+* * *
+As you can see, you can find some bone tag for player model.
+```
+head (ph)
+right arm (pra)
+right forearm (prfa)
+left arm (pla)
+left forearm (plfa)
+hip (phip)
+waist (pw)
+chest (pc)
+right leg (prl)
+right foreleg (prfl)
+left leg (pll)
+left foreleg (plfl)
+left item (pli)
+right item (pri)
+```
+* **Step 3**. Animating your own animation
+* * *
+![7](https://github.com/user-attachments/assets/48b9d94d-586c-4259-9bf7-e7310f35e300)
+* * *
+
+## Run your animation
+You can easily run your animation to execute this command.
+```
+/bm player <limb> <animation>
+```
+* * *
+![](https://github.com/user-attachments/assets/f16c9cf3-27e2-4476-88e6-a1ca642dcc63)
+* * *
