@@ -1,4 +1,4 @@
-## Animating
+## Animating your own model
 ![](https://github.com/user-attachments/assets/611cb276-f603-40f9-bb7a-345e4f5b8d66)  
 * * *
 As you can see, BetterModel supports model animation.
