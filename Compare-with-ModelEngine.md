@@ -3,7 +3,7 @@ To reduce your learning time and use BetterModel effortlessly, I'm currently mak
 Since there are many features shared with MEG, I strongly suggest you to refer both of BM and MEG wiki.
 
 ## Comparison with MEG
-| | MEG | BM |
+| | ModelEngine | BetterModel |
 | --- | --- | --- |
 | Open source | ❌ | ✅ |
 | Free license | ❌ | ✅ |
