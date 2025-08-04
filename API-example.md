@@ -1,6 +1,6 @@
-### Architecture
-
+## Architecture
 ![0](https://github.com/user-attachments/assets/9ae218ad-8c50-4112-89a1-5c1f3a939713)  
+* * *
 To use BetterModel's API, you have to know about BM's architecture.
 
 1. **Raw data** - raw data of model file (like .bbmodel)
@@ -8,7 +8,7 @@ To use BetterModel's API, you have to know about BM's architecture.
 3. **Renderer** - A renderer of blueprint (model, limb) -> Creates render pipeline (a tree of model bone)
 4. **Tracker** - A tracker of renderer (entity, dummy) -> Schedules render pipeline and sync with world or entity.
 
-### Repository
+## Repository
 ![Maven Central Version](https://img.shields.io/maven-central/v/io.github.toxicity188/BetterModel)  
 I published BM's API at [maven central](https://central.sonatype.com/artifact/io.github.toxicity188/BetterModel).
 ```kotlin
@@ -21,17 +21,19 @@ dependencies {
 }
 ```
 
-### API Tester plugin
+## API Tester plugin
 You can always see my test plugin at [here](https://github.com/toxicity188/BetterModel/blob/master/test-plugin/src/main/java/kr/toxicity/model/test/RollTester.java).  
 You can also follow my [MythicMobs support](https://github.com/toxicity188/BetterModel/tree/master/core/src/main/kotlin/kr/toxicity/model/compatibility/mythicmobs/mechanic) to refer how BM's API is work.
 
-### Gets some model or limb
+## General API usage
+
+#### Gets some model or limb
 ```java
 BetterModel.model("demon_knight"); //A model file in BetterModel/models (for general model with textures)
 BetterModel.limb("steve"); //A model file in BetterModel/players (for player model with no textures)
 ```
 
-### Creates model
+#### Creates model
 You can apply some model to specific entity or player.
 ```java
 EntityTracker tracker = BetterModel.model("demon_knight")
@@ -55,13 +57,13 @@ DummyTracker skinTracker = BetterModel.limb("steve")
     .orElse(null);
 ```
 
-### Gets entity tracker's registry
+#### Gets entity tracker's registry
 ```java
 BetterModel.registry(uuid); //Gets optional registry from some uuid
 BetterModel.registry(entity); //Gets optional registry from some entity if entity has model data.
 ``` 
 
-### Checks some entity is hitbox entity
+#### Checks some entity is hitbox entity
 ```java
 if (entity instanceof HitBox hitbox) {
     Entity source = hitbox.source(); //Gets source entity
@@ -69,7 +71,7 @@ if (entity instanceof HitBox hitbox) {
 }
 ```
 
-### Runs animation
+#### Runs animation
 ```java
 BetterModel.registry(entity) //Gets tracker registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
@@ -79,7 +81,7 @@ BetterModel.registry(entity) //Gets tracker registry.
 });
 ```
 
-### Gets bone
+#### Gets bone
 ```java
 RenderedBone bone = BetterModel.registry(entity) //Gets tracker registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
@@ -87,7 +89,7 @@ RenderedBone bone = BetterModel.registry(entity) //Gets tracker registry.
     .orElse(null);
 ```
 
-### Gets bone's world position
+#### Gets bone's world position
 ```java
 Vector3f wpos = BetterModel.registry(entity) //Gets tracker registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
@@ -98,7 +100,7 @@ if (wpos == null) return;
 Location finalLocation = entity.getLocation().add(wpos.x, wpos.y, wpos.z) //Final bone's world position = base entity's location + bone's position
 ```
 
-### Gets bone's currently played animation
+#### Gets bone's currently played animation
 ```java
 RunningAnimation runningAnimation = BetterModel.registry(entity) //Gets tracker registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
@@ -116,7 +118,7 @@ BetterModel.registry(entity) //Gets tracker registry.
         boolean showSuccess = tracker.show(player); //Show
     });
 ```
-### Gets animation's length
+#### Gets animation's length
 ```java
 BetterModel.limb("steve") //Gets model first
     .flatMap(r -> r.animation("roll")) //Flat map to optional animation
@@ -124,7 +126,7 @@ BetterModel.limb("steve") //Gets model first
     .orElse(0F) //Null value
 ```
 
-### Add view/spawn/hide filter
+#### Add view/spawn/hide filter
 ```java
 @EventHandler
 public void spawn(CreateTrackerEvent event) {
@@ -132,19 +134,19 @@ public void spawn(CreateTrackerEvent event) {
 }
 ```
 
-### Removes some tracker
+#### Removes some tracker
 ```java
 BetterModel.registry(entity) //Gets tracker registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
     .ifPresent(Tracker::close);
 ```
 
-### Removes all tracker of some entity
+#### Removes all tracker of some entity
 ```java
 BetterModel.registry(entity).ifPresent(EntityTrackerRegistry::close);
 ```
 
-### Update some tracker's display data
+#### Update some tracker's display data
 ```java
 EntityTracker tracker = BetterModel.model("demon_knight")
     .map(r -> r.create(entity, TrackerModifier.DEFAULT, t -> {
