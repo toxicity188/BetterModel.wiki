@@ -13,4 +13,6 @@ BetterModel has some commands.
 ```
 /npc model <model> - set model
 /npc model - remove model
+
+/npc animate <animation> [speed] [player] - Animates this model
 ```
