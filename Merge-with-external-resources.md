@@ -1,13 +1,13 @@
 Since there's some frequently asked question about merging, I want to notice about how to merge with external resource.
 
-### ItemsAdder
+## ItemsAdder
 Note that you need ItemsAdder at least equals or more than version [4.0.4](https://github.com/PluginBugs/Issues-ItemsAdder/issues/3969).  
 ```yaml
 build-folder-location: ItemsAdder/contents/BetterModel/resourcepack
 pack-type: folder #BetterModel/config.yml
 ```
 
-### Nexo
+## Nexo
 ```yaml
 build-folder-location: Nexo/pack/external_packs/BetterModel
 pack-type: zip #BetterModel/config.yml
