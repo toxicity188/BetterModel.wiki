@@ -5,7 +5,7 @@ Since there are many features shared with MEG, I strongly suggest you to refer b
 ## Major comparison with MEG
 | | ModelEngine | BetterModel |
 | --- | --- | --- |
-| Open source and Free license | ❌ | ✅ |
+| Open source and free license | ❌ | ✅ |
 | Fast update | ❌ | ✅ |
 | Accurate position sync | ❌ | ✅ |
 | Optimized traffic | ❌ | ✅ |
