@@ -5,6 +5,7 @@
 
 ### Model tutorial
 - [1. Create model](https://github.com/toxicity188/BetterModel/wiki/Create-your-own-model-using-BlockBench)
+- [2. Animating model](https://github.com/toxicity188/BetterModel/wiki/Animating-your-own-model)
 
 ### Compatibility (MythicMobs)
 - [Script](https://github.com/toxicity188/BetterModel/wiki/MythicMobs-Script-Compatibility)
