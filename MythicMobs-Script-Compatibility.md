@@ -1,7 +1,7 @@
-### Shared script with ModelEngine
+## Shared script with ModelEngine
 As i mentioned [before](https://github.com/toxicity188/BetterModel/wiki/ModelEngine-compatibility), I'm currently making MythicMobs support followed by MEG's wiki.
 
-### Mechanics
+#### Mechanics
 - [model](https://github.com/toxicity188/BetterModel/wiki/Mechanic-%E2%80%90-model)
 - [state](https://github.com/toxicity188/BetterModel/wiki/Mechanic-%E2%80%90-state)
 - [defaultstate](https://github.com/toxicity188/BetterModel/wiki/Mechanic-%E2%80%90-defaultstate)
@@ -18,8 +18,8 @@ As i mentioned [before](https://github.com/toxicity188/BetterModel/wiki/ModelEng
 - bodyrotation
 - lockmodel
 
-### Targeters
+#### Targeters
 - modelpart
 
-### Conditions
+#### Conditions
 - modelhaspassenger
