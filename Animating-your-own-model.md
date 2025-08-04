@@ -20,7 +20,7 @@ There are some built-in animation to run automatically.
 * * *
 You can put a math-expression in your keyframe by using Molang.
 
-> **Tip**  
+> ### Tip 
 > You can learn about Molang in [here](https://learn.microsoft.com/en-us/minecraft/creator/reference/content/molangreference/?view=minecraft-bedrock-stable).
 
 ## Testing animation
