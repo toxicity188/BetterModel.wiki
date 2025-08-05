@@ -1,9 +1,5 @@
-<div align="center">  
-
-![](https://github.com/user-attachments/assets/d9b46080-e7ab-4e12-a395-174c94e63cea)  
+![](https://github.com/user-attachments/assets/64c82d2a-6a79-4cf7-8ebf-c582166f9537)  
 Welcome to **BetterModel Wiki!**
-
-</div>
 
 ## ⚡What is BetterModel?
 BetterModel allows you to make **fully server-side 3D model** by using an item-display packet.
