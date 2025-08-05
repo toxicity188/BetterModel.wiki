@@ -5,7 +5,7 @@ BetterModel supports **animating model per each player**.
 
 ## Usage in Citizens2
 ```
-/npc animate <animation> [speed] [player] - Animates this model
+/npc animate <id> <animation> [speed] [player] - Animates this model
 ```
 
 ## Usage in API
