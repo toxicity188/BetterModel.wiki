@@ -16,6 +16,7 @@ I'm currently making this plugin based on [ModelEngine's wiki](https://git.lumin
 | Folia support | ❌ | ✅ |
 | Lightweight source code | ❌ | ✅ |
 | Math animation | ❌ | ✅ |
+| per-player animation | ❌ | ✅ |
 | Detailed player model limb | ❌ | ✅ |
 | Shaderspack support in player model | ❌ | ✅ |
 
