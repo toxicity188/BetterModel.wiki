@@ -1,7 +1,7 @@
 ## Per-player animation
 ![](https://github.com/user-attachments/assets/39e72652-d484-48a6-85d0-47e18d382275)
 * * *
-BetterModel supports **animation model per each player**.
+BetterModel supports **animatiog model per each player**.
 
 ## Usage in Citizens2
 ```
