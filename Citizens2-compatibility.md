@@ -1,0 +1,13 @@
+## Citizens2 compatibility
+BetterModel supports Citizens2 with some command.
+
+## Sets a model of some NPC
+```
+/npc model <model> - sets some model to NPC
+/npc model - remove model from NPC
+```
+
+### Animates a model of some NPC
+```
+/npc animate <animation> [speed] [player] - Animates this model
+```
