@@ -9,6 +9,7 @@
 - [Create model](https://github.com/toxicity188/BetterModel/wiki/Create-your-own-model-using-BlockBench)  
 - [Animating model](https://github.com/toxicity188/BetterModel/wiki/Animating-your-own-model)  
   - [Math animation](https://github.com/toxicity188/BetterModel/wiki/Math-animation)
+  - [Per-player animation](https://github.com/toxicity188/BetterModel/wiki/Per%E2%80%90player-animation)
 - [Create player animation](https://github.com/toxicity188/BetterModel/wiki/Create-player-animation)  
 
 #### Compatibility (MythicMobs)
