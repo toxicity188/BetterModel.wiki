@@ -24,4 +24,4 @@ If you complete your animation, you can test your animation by this command.
 
 ## Sub-docs
 - [Math animation](https://github.com/toxicity188/BetterModel/wiki/Math-animation)
-
+- [Per-player animation](https://github.com/toxicity188/BetterModel/wiki/Per%E2%80%90player-animation)
