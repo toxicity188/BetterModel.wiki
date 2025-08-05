@@ -159,3 +159,17 @@ if (tracker != null) {
     tracker.update(TrackerUpdateAction.billboard(Display.Billboard.CENTER), BonePredicate.TRUE); //Billboard with bone predicate
 }
 ```
+
+#### Animate animation per specific player
+```java
+//Creates animation modifier
+AnimationModifier modifier = AnimationModifier.builder()
+    .player(player) //Sets target player
+    .type(AnimationIterator.Type.PLAY_ONCE)
+    .build()
+
+BetterModel.registry(entity) //Gets tracker registry.
+    .map(reg -> reg.tracker("model")) //Gets tracker by it's name
+    .ifPresent(tracker -> tracker.animate("animation_name", modifier);
+});
+```
