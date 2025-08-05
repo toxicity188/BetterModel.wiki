@@ -22,3 +22,6 @@ If you complete your animation, you can test your animation by this command.
 /bm test <model> <animation>
 ```
 
+## Sub-docs
+- [Math animation](https://github.com/toxicity188/BetterModel/wiki/Math-animation)
+
