@@ -8,11 +8,3 @@ BetterModel has some commands.
 /bettermodel play <model> <animation> — Plays player animation.
 /bettermodel test <model> <animation> [player] [location] — Tests some model's animation to specific player
 ```
-
-## Citizens
-```
-/npc model <model> - set model
-/npc model - remove model
-
-/npc animate <animation> [speed] [player] - Animates this model
-```
