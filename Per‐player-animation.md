@@ -9,12 +9,4 @@ BetterModel supports **animating model per each player**.
 ```
 
 ## Usage in API
-```java
-AnimationModifier modifier = AnimationModifier.builder()
-    .player(player) //Sets target player
-    .type(AnimationIterator.Type.PLAY_ONCE)
-    .build()
-
-//Animate some model with this modifer
-model.animate(animation, modifier)
-```
+Check the API docs in [here](https://github.com/toxicity188/BetterModel/wiki/API-example#animate-animation-per-specific-player).
