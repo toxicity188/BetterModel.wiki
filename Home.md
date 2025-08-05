@@ -1,4 +1,5 @@
 ![](https://github.com/user-attachments/assets/64c82d2a-6a79-4cf7-8ebf-c582166f9537)  
+* * *
 Welcome to **BetterModel Wiki!**
 
 ## ⚡What is BetterModel?
