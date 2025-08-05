@@ -12,8 +12,9 @@
   - [Per-player animation](https://github.com/toxicity188/BetterModel/wiki/Per%E2%80%90player-animation)
 - [Create player animation](https://github.com/toxicity188/BetterModel/wiki/Create-player-animation)  
 
-#### Compatibility (MythicMobs)
-- [Script](https://github.com/toxicity188/BetterModel/wiki/MythicMobs-Script-Compatibility)
+#### Compatibility
+- [MythicMobs](https://github.com/toxicity188/BetterModel/wiki/MythicMobs-Compatibility)
+- [Citizens2](https://github.com/toxicity188/BetterModel/wiki/Citizens2-compatibility)
 
 ## FAQ
 - [General FAQ](https://github.com/toxicity188/BetterModel/wiki/FAQ)
