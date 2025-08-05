@@ -7,7 +7,7 @@ BetterModel supports Citizens2 with some command.
 /npc model - remove model from NPC
 ```
 
-### Animates a model of some NPC
+## Animates a model of some NPC
 ```
 /npc animate <animation> [speed] [player] - Animates this model
 ```
