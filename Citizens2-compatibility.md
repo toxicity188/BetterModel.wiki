@@ -11,3 +11,8 @@ BetterModel supports Citizens2 with some command.
 ```
 /npc animate <id> <animation> [speed] [player] - Animates this model
 ```
+
+## Animates some player NPC
+```
+/npc limb <id> <limb model> <animation> [player] - Animates this player
+```
