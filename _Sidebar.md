@@ -20,6 +20,8 @@
 ## FAQ
 - [General FAQ](https://github.com/toxicity188/BetterModel/wiki/FAQ)
 - [Merge with external resources](https://github.com/toxicity188/BetterModel/wiki/Merge-with-external-resources)
+  - [ItemsAdder](https://github.com/toxicity188/BetterModel/wiki/Merge-with-ItemsAdder)
+  - [Nexo](https://github.com/toxicity188/BetterModel/wiki/Merge-with-Nexo)
 
 ## API
 - [API example](https://github.com/toxicity188/BetterModel/wiki/API-example)
