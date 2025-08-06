@@ -1,5 +1,4 @@
-![](https://github.com/user-attachments/assets/64c82d2a-6a79-4cf7-8ebf-c582166f9537)  
-* * *
+![](https://github.com/user-attachments/assets/ee777f73-b405-4836-a76d-134c0b66bb93)  
 Welcome to **BetterModel Wiki!**
 
 ## ▶️Example video (YouTube)
