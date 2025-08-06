@@ -4,9 +4,7 @@
 BetterModel supports **animating model per each player**.
 
 ## Usage in Citizens2
-```
-/npc animate <id> <animation> [speed] [player] - Animates this model
-```
+Check the compatibility does in [here](https://github.com/toxicity188/BetterModel/wiki/Citizens2-compatibility).
 
 ## Usage in API
 Check the API docs in [here](https://github.com/toxicity188/BetterModel/wiki/API-example#animate-animation-per-specific-player).
