@@ -2,6 +2,8 @@
 ![](https://github.com/user-attachments/assets/5976ed67-a4d1-4bb4-848c-65789efecb1a)
 * * *
 Add one of these bone tag to your group's name or set group's name as **hitbox**.  
+> ### Tip
+> You can **always hide this element in BlockBench!**
 ```
 b_
 ob_
