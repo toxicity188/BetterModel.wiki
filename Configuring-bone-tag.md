@@ -1,11 +1,12 @@
 ## Custom hitbox
 ![](https://github.com/user-attachments/assets/5976ed67-a4d1-4bb4-848c-65789efecb1a)
 * * *
-Add one of these bone tag to your group's name or set group's name as **hitbox**.  
+* **Step 1.** Add one of these bone tag to your group's name or set group's name as **hitbox**.  
 ```
 b_
 ob_
 ```
+* **Step 2.** To define hitbox's size, create a element in this group and resize it as you want.
 > ### Tip
 > You can **always hide this element in BlockBench!**
 * * *
