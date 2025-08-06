@@ -1,6 +1,6 @@
 ## Merge with Nexo
 
-Just Add **plugins/BetterModel/build.zip** to Pack.import.from_location in settings.yml.
+Just Add **plugins/BetterModel/build.zip** to Pack.import.from_location in Nexo/settings.yml.
 
 ```yaml
   import:
