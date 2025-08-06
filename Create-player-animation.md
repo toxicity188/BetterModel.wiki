@@ -50,4 +50,4 @@ You can easily run your animation to execute this command.
 ## Shaderspack compatibility
 ![](https://github.com/user-attachments/assets/034dd64c-6889-4a01-961d-e69679b1c71b)  
 * * *
-If your server and client's version is 1.21.4 or higher, **player model is compatible with Shaderspack.**
+If your server and client version is 1.21.4 or higher, **player model is compatible with Shaderspack.**
