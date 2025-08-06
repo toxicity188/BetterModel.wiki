@@ -17,6 +17,7 @@ As I mentioned in [here](https://github.com/toxicity188/BetterModel/wiki/ModelEn
 - dismountallmodel
 - bodyrotation
 - lockmodel
+- remapmodel
 
 #### Targeters
 - modelpart
