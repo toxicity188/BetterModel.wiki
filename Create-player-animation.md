@@ -5,7 +5,6 @@ As you can see, BetterModel supports **player model with player's own skin witho
 
 > ### ⚠️Caution  
 > ViaVersion is not supported in <=1.21.3 server/client and >=1.21.4 server/client.  
-> Shaderspack compatibility is provided only **>=1.21.4 client**.
 
 ## Make your animation
 * **Step 1**. Go to plugins/BetterModel/**players** folder
@@ -47,3 +46,8 @@ You can easily run your animation to execute this command.
 * * *
 ![](https://github.com/user-attachments/assets/f16c9cf3-27e2-4476-88e6-a1ca642dcc63)
 * * *
+
+## Shaderspack compatibility
+![](https://github.com/user-attachments/assets/034dd64c-6889-4a01-961d-e69679b1c71b)  
+* * *
+If your server and client's version is 1.21.4 or higher, **player model is compatible with Shaderspack.**
