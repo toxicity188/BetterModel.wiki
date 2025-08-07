@@ -2,7 +2,7 @@
 To reduce your learning time and use BetterModel effortlessly,  
 I'm currently making this plugin based on [ModelEngine's wiki](https://git.lumine.io/mythiccraft/model-engine-4/-/wikis/home).  
 
-> ### Tip
+> [!TIP]\
 > Since there are many features shared with MEG, **I strongly suggest you to refer both of BM and MEG wiki.**
 
 ## Major comparison with MEG
