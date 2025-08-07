@@ -109,7 +109,7 @@ RunningAnimation runningAnimation = BetterModel.registry(entity) //Gets tracker 
     .orElse(null);
 ```
 
-### Hide/Show some model tracker
+#### Hide/Show some model tracker
 ```java
 BetterModel.registry(entity) //Gets tracker registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
