@@ -7,14 +7,14 @@ b_
 ob_
 ```
 * **Step 2.** To define hitbox's size, create a element in this group and resize it as you want.
-> ### Tip
+> [!TIP]\
 > You can **always hide this element in BlockBench!**
 * * *
 ![](https://github.com/user-attachments/assets/94aee9ed-9c2f-4975-92c4-3ea84ae31d24)  
 * * *
 You can make a multiple hitbox too.
 
-> ### Tip
+> [!TIP]\
 > Hitbox will **follow parent bone's animation.**
 
 ## Custom nametag
