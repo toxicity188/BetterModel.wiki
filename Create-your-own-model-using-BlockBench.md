@@ -2,7 +2,7 @@
 First, we uses **BlockBench model file (.bbmodel)** to make a model.  
 you can download BlockBench [here](https://www.blockbench.net/downloads).  
 
-> ### Tip 
+> [!TIP]\
 > Since we follow BlockBench modeling, you should check [how to modeling and animating](https://www.blockbench.net/wiki/guides/bedrock-modeling).
 ## Create your own model project
 ![](https://github.com/user-attachments/assets/d183a96a-b644-4be4-af52-3f2fb5e06ead)  
@@ -11,7 +11,7 @@ you can download BlockBench [here](https://www.blockbench.net/downloads).
 First, you should generate your model as **Generic model**.  
 You can create your own model by using **Cube**.
 
-> ### Tip 
+> [!TIP]\
 > ⚠️ Mesh is not supported.  
 > ⚠️ If your client version is **1.21.3 or less**, cube rotation will be limited. (-45, -22.5, 0, 22.5, 45 degrees with only one axis)  
 > 💡 If your client version is **1.21.4 or more**, cube with any rotation can be rendered.
@@ -54,7 +54,7 @@ plugins/BetterModel/build(.zip)
 /bettermodel spawn <model> [entity type] [scale]
 ```
 
-> ### Tip 
+> [!TIP]\
 > If you're using external resource to merge resource pack, you can check FAQ in [here](https://github.com/toxicity188/BetterModel/wiki/Merge-with-external-resources).
 
 * * *
