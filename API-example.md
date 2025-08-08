@@ -14,7 +14,7 @@ I published BM's API at these repositories.
 - [Maven central](https://central.sonatype.com/artifact/io.github.toxicity188/bettermodel)
 - [Github packages](https://github.com/toxicity188/BetterModel/packages/)
 
-## Release
+#### Release
 ```kotlin
 repositories {
     mavenCentral()
@@ -24,7 +24,7 @@ dependencies {
     compileOnly("io.github.toxicity188:bettermodel:VERSION")
 }
 ```
-## Snapshot
+#### Snapshot
 ```kotlin
 repositories {
     maven("https://maven.pkg.github.com/toxicity188/BetterModel")
