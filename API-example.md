@@ -170,6 +170,5 @@ AnimationModifier modifier = AnimationModifier.builder()
 
 BetterModel.registry(entity) //Gets tracker registry.
     .map(reg -> reg.tracker("model")) //Gets tracker by it's name
-    .ifPresent(tracker -> tracker.animate("animation_name", modifier);
-});
+    .ifPresent(tracker -> tracker.animate("animation_name", modifier));
 ```
