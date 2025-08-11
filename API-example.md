@@ -12,7 +12,7 @@ To use BetterModel's API, you have to know about BM's architecture.
 ![Maven Central Version](https://img.shields.io/maven-central/v/io.github.toxicity188/bettermodel)  
 I published BM's API at these repositories.
 - [Maven Central](https://central.sonatype.com/artifact/io.github.toxicity188/bettermodel)
-- [GitHub Packages](https://github.com/toxicity188/BetterModel/packages/)
+- [GitHub Packages](https://github.com/toxicity188/BetterModel/packages/2612087)
 
 #### Release
 ```kotlin
