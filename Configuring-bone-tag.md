@@ -21,6 +21,10 @@ You can make a multiple hitbox too.
 ![](https://github.com/user-attachments/assets/9bf8436b-e4cf-4844-8e78-dd0dc1e81247)  
 Just create a group with bone tag **tag_**. 
 
+## Custom shadow
+![](https://github.com/user-attachments/assets/7e195830-be6b-4bdc-81d5-82f7cd207a0d)  
+Just create a group named "shadow", add a element to group and size it as you want.
+
 ## Test
 ![](https://github.com/user-attachments/assets/8dbabc90-f2c9-44fd-b0e8-c90fb183117d)  
 * * *
