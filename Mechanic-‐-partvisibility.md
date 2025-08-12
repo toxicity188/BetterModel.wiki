@@ -7,3 +7,5 @@ Toggle the visibility of a renderer bone. ([MEG](https://git.lumine.io/mythiccra
 | child | children | Should apply children bone too | boolean | false |
 | exactmatch | ex, exact, match | Should part id is matched exactly | boolean | true |
 | visibility | v, visible | visibility of part | boolean | false |
+## Parent docs
+- [MythicMobs Compatibility](https://github.com/toxicity188/BetterModel/wiki/MythicMobs-Compatibility)
