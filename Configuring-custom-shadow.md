@@ -4,3 +4,6 @@ Just create a group named "shadow", add a element to group and size it as you wa
 
 > [!TIP]\
 > You can **always hide this element in BlockBench!**
+
+## Parent docs
+- [Configuring bone tag](https://github.com/toxicity188/BetterModel/wiki/Configuring-bone-tag)
