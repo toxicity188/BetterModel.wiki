@@ -4,7 +4,7 @@
 As you can see, BetterModel supports model animation.
 
 #### Built-in animation
-There are some built-in animation to run automatically.
+There are some **built-in animation** to run automatically.
 
 - idle
 - death
@@ -12,6 +12,11 @@ There are some built-in animation to run automatically.
 - idle_fly
 - walk_fly
 - jump
+
+And there are **some special animation features** you can use for advanced animating.
+- [Math animation](https://github.com/toxicity188/BetterModel/wiki/Math-animation)
+- [Per-player animation](https://github.com/toxicity188/BetterModel/wiki/Per%E2%80%90player-animation)
+
 
 ## Testing animation
 ![](https://github.com/user-attachments/assets/e4187e22-2754-4188-878f-3df9f5eb7144)  
@@ -21,7 +26,3 @@ If you complete your animation, you can test your animation by this command.
 ```
 /bm test <model> <animation>
 ```
-
-## Sub-docs
-- [Math animation](https://github.com/toxicity188/BetterModel/wiki/Math-animation)
-- [Per-player animation](https://github.com/toxicity188/BetterModel/wiki/Per%E2%80%90player-animation)
