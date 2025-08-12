@@ -11,9 +11,9 @@
   - [Math animation](https://github.com/toxicity188/BetterModel/wiki/Math-animation)
   - [Per-player animation](https://github.com/toxicity188/BetterModel/wiki/Per%E2%80%90player-animation)
 - [Configuring bone tag](https://github.com/toxicity188/BetterModel/wiki/Configuring-bone-tag)
-  - [custom hitbox](https://github.com/toxicity188/BetterModel/wiki/Configuring-custom-hitbox)
-  - [custom nametag](https://github.com/toxicity188/BetterModel/wiki/Configuring-custom-nametag)
-  - [custom shadow](https://github.com/toxicity188/BetterModel/wiki/Configuring-custom-shadow)
+  - [Custom hitbox](https://github.com/toxicity188/BetterModel/wiki/Configuring-custom-hitbox)
+  - [Custom nametag](https://github.com/toxicity188/BetterModel/wiki/Configuring-custom-nametag)
+  - [Custom shadow](https://github.com/toxicity188/BetterModel/wiki/Configuring-custom-shadow)
 - [Create player animation](https://github.com/toxicity188/BetterModel/wiki/Create-player-animation)  
 
 #### Compatibility
