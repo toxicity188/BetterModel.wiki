@@ -9,4 +9,7 @@ query.anim_time - current keyframe's animation time
 
 > [!TIP]\
 > You can learn about Molang in [here](https://learn.microsoft.com/en-us/minecraft/creator/reference/content/molangreference/?view=minecraft-bedrock-stable).  
-> Since BetterModel uses external [Molang implementation](https://github.com/Ocelot5836/molang-compiler), Some features can not work properly. 
+> Since BetterModel uses external [Molang implementation](https://github.com/Ocelot5836/molang-compiler), Some features can not work properly.
+
+## Parent docs
+- [Animating your own model](https://github.com/toxicity188/BetterModel/wiki/Animating-your-own-model) 
