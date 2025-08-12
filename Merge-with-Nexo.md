@@ -14,3 +14,6 @@ Just Add **plugins/BetterModel/build.zip** to Pack.import.from_location in Nexo/
       import_pack: false
       exclude_shaders: false
 ```
+
+## Parent docs
+- [Merge with external resources](https://github.com/toxicity188/BetterModel/wiki/Merge-with-external-resources)
