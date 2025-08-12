@@ -16,3 +16,6 @@ You can make a multiple hitbox too.
 
 > [!TIP]\
 > Hitbox will **follow parent bone's animation.**
+
+## Parent docs
+- [Configuring bone tag](https://github.com/toxicity188/BetterModel/wiki/Configuring-bone-tag)
