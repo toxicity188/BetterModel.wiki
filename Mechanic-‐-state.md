@@ -8,3 +8,6 @@ Play or stop an animation on a model. ([MEG](https://git.lumine.io/mythiccraft/m
 | lerpout | lo | lerp-out time | int | 0 |
 | speed | sp | animation speed | float | 1 |
 | remove | r | should remove this animation | boolean | false |
+
+## Parent docs
+- [MythicMobs Compatibility](https://github.com/toxicity188/BetterModel/wiki/MythicMobs-Compatibility)
