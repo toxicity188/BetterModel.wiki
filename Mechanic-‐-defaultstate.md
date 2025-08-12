@@ -8,3 +8,6 @@ Configure the default animations of an active model. ([MEG](https://git.lumine.i
 | lerpin | li | lerp-in time | int | 1 |
 | lerpout | lo | lerp-out time | int | 0 |
 | speed | sp | animation speed | float | 1 |
+
+## Parent docs
+- [MythicMobs Compatibility](https://github.com/toxicity188/BetterModel/wiki/MythicMobs-Compatibility)
