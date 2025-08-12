@@ -6,3 +6,6 @@ Note that you need ItemsAdder at least equals or more than version [4.0.4](https
 build-folder-location: ItemsAdder/contents/BetterModel/resourcepack
 pack-type: folder #BetterModel/config.yml
 ```
+
+## Parent docs
+- [Merge with external resources](https://github.com/toxicity188/BetterModel/wiki/Merge-with-external-resources)
