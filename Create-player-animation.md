@@ -16,7 +16,7 @@ As you can see, BetterModel supports **player model with player's own skin witho
 ![](https://github.com/user-attachments/assets/16c52791-1d94-47e5-9586-6fcc30f97e0c)  
 ![](https://github.com/user-attachments/assets/88b21e3e-3b0e-4c1c-8163-e33090bff5f4)
 * * *
-As you can see, you can find some bone tag for player model.
+As you can see, you can find some bone tags for player model.
 ```
 head (ph)
 right arm (pra)
