@@ -7,6 +7,7 @@ As you can see, BetterModel supports model animation.
 There are some **built-in animation** to run automatically.
 
 - idle
+- spawn
 - death
 - walk
 - idle_fly
