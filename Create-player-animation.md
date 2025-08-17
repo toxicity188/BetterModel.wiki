@@ -33,6 +33,11 @@ left foreleg (plfl)
 left item (pli)
 right item (pri)
 ```
+These bone tags can be used in **general model too**.  
+> [!TIP]\
+> Model without textures - limb  
+> Model with textures - model
+
 * **Step 3**. Animating your own animation
 * * *
 ![7](https://github.com/user-attachments/assets/48b9d94d-586c-4259-9bf7-e7310f35e300)
