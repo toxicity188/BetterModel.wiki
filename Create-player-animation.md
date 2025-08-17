@@ -4,7 +4,7 @@
 As you can see, BetterModel supports **player model with player's own skin without textures**.
 
 > [!CAUTION]\
-> ViaVersion is not supported in <=1.21.3 server/client and >=1.21.4 server/client.  
+> ViaVersion is not supported between <=1.21.3 server/client and >=1.21.4 server/client.  
 
 ## Make your animation
 * **Step 1**. Go to plugins/BetterModel/**players** folder
