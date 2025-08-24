@@ -92,10 +92,10 @@ public final class ModelProfiler extends JavaPlugin {
 ```
 
 As you can see, It can filter all of ClientboundSetEntityDataPacket and collect the orignal packet's buffer size per each player.  
-It is not totally accurate network resource usage, but It can be a good profiler to check about inefficiency of model plugin.
+It is not totally accurate network resource usage, but It can be a good profiler to check the efficiency of some model plugin.
 
 ### Profiling tool
-- ModelProfile in above
+- ModelProfiler in above
 - [TrafficProfiler 1.2](https://github.com/toxicity188/TrafficProfiler)
 - [Soul Knight created by torotoro](https://youtu.be/5GhtsPM-hrs?si=9XC85wxlKgoZTiW2)
 
