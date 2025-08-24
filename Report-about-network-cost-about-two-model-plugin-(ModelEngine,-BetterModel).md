@@ -97,7 +97,7 @@ It is not totally accurate network resource usage, but It can be a good profiler
 ### Profiling tool
 - ModelProfile in above
 - [TrafficProfiler 1.2](https://github.com/toxicity188/TrafficProfiler)
-- [Soul Knight by torotoro](https://youtu.be/5GhtsPM-hrs?si=9XC85wxlKgoZTiW2)
+- [Soul Knight created by torotoro](https://youtu.be/5GhtsPM-hrs?si=9XC85wxlKgoZTiW2)
 
 ### Profiling step
 1. Summon soul knight as husk, testing idle and damage tint
@@ -175,7 +175,7 @@ But It shows low packet usage than ModelEngine in all of animation.
  }
 }
 ```
-And 90 of seconds of summary is 3,769kb of data, and 338 of rotation packet. (=4,107kb)  
+And 90 seconds of summary is 3,769kb of data, and 338 of rotation packet. (=4,107kb)  
 You can see that BetterModel only consumes **32.05%** size of packet compared with ModelEngine.
 
 ### Conclusion
