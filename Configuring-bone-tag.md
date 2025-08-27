@@ -14,4 +14,4 @@ You can always spawn your own model for testing.
 ```
 
 ## Next docs
-- [Create-player-animation](https://github.com/toxicity188/BetterModel/wiki/Create-player-animation)
+- [Create player animation](https://github.com/toxicity188/BetterModel/wiki/Create-player-animation)
