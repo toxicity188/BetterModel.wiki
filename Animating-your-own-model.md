@@ -27,3 +27,6 @@ If you complete your animation, you can test your animation by this command.
 ```
 /bm test <model> <animation>
 ```
+
+## Next docs
+- [Configuring bone tag](https://github.com/toxicity188/BetterModel/wiki/Configuring-bone-tag)
