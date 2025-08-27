@@ -26,5 +26,8 @@
   - [ItemsAdder](https://github.com/toxicity188/BetterModel/wiki/Merge-with-ItemsAdder)
   - [Nexo](https://github.com/toxicity188/BetterModel/wiki/Merge-with-Nexo)
 
+## Caution
+- [ViaVersion Support range](https://github.com/toxicity188/BetterModel/wiki/ViaVersion-support-range)
+
 ## API
 - [API example](https://github.com/toxicity188/BetterModel/wiki/API-example)
