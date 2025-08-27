@@ -7,7 +7,7 @@ I'm currently making this plugin based on [ModelEngine's wiki](https://git.lumin
 
 ## Major comparison with MEG
 | | ModelEngine | BetterModel |
-| --- | --- | --- |
+| --- | :---: | :---: |
 | Open source and free license | ❌ | ✅ |
 | Fast update | ❌ | ✅ |
 | Accurate position sync | ❌ | ✅ |
