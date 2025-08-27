@@ -3,7 +3,7 @@ First, we uses **BlockBench model file (.bbmodel)** to make a model.
 you can download BlockBench [here](https://www.blockbench.net/downloads).  
 
 > [!TIP]\
-> Since we follow BlockBench modeling, you should check [how to modeling and animating](https://www.blockbench.net/wiki/guides/bedrock-modeling).
+> Since we follow BlockBench's modeling, It will be helpful to check [how to modeling and animating](https://www.blockbench.net/wiki/guides/bedrock-modeling).
 ## Create your own model project
 ![](https://github.com/user-attachments/assets/d183a96a-b644-4be4-af52-3f2fb5e06ead)  
 ![](https://github.com/user-attachments/assets/711cb24f-7fba-4687-8ee3-a54195835388)  
@@ -60,3 +60,6 @@ plugins/BetterModel/build(.zip)
 * * *
 ![5](https://github.com/user-attachments/assets/26e79e42-d2af-42db-b068-983aefafebc7)  
 * * *
+
+## Next docs
+- [Animating your own model](https://github.com/toxicity188/BetterModel/wiki/Animating-your-own-model)
