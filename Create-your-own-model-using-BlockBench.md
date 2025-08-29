@@ -35,6 +35,9 @@ There's some built-in bone tag in BetterModel.
 - **b_**, **ob_** or **hitbox** - This model bone is used to hit box.
 - **p_** - This bone can be mounted with hitbox.
 
+## External features
+- [Template texture](https://github.com/toxicity188/BetterModel/wiki/Template-texture)
+
 ## Import model
 * Put your model file to BetterModel's plugin folder.
 ```
