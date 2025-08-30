@@ -43,8 +43,11 @@ You can also follow my [MythicMobs support](https://github.com/toxicity188/Bette
 
 #### Gets some model or limb
 ```java
-BetterModel.model("demon_knight"); //A model file in BetterModel/models (for general model with textures)
-BetterModel.limb("steve"); //A model file in BetterModel/players (for player model with no textures)
+BetterModel.model("demon_knight"); //A model file in BetterModel/models (for general model with saving)
+BetterModel.limb("steve"); //A model file in BetterModel/players (for player model with no saveing)
+
+BetterModel.modelOrNull("demon_knight"); //general model or null
+BetterModel.limbOrNull("steve"); //player model or null
 ```
 
 #### Creates model
