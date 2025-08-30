@@ -5,5 +5,9 @@ Just create a group with bone tag **tag_**.
 > [!TIP]\
 > You can **always hide this element in BlockBench!**
 
+You can use specific bone tags.
+- **ptag_** - player's tag (always visible)
+- **mtag_** - mob's tag (visible with cursor)
+
 ## Parent docs
 - [Configuring bone tag](https://github.com/toxicity188/BetterModel/wiki/Configuring-bone-tag)
