@@ -35,8 +35,8 @@ right item (pri)
 ```
 These bone tags can be used in **general model too**.  
 > [!TIP]\
-> Model without textures - limb  
-> Model with textures - model
+> Model without saving - limb  
+> Model with saving - model
 
 * **Step 3**. Animating your own animation
 * * *
