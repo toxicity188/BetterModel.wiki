@@ -21,6 +21,7 @@
 - [MythicMobs](https://github.com/toxicity188/BetterModel/wiki/MythicMobs-Compatibility)
 - [Citizens2](https://github.com/toxicity188/BetterModel/wiki/Citizens2-compatibility)
 - [Nexo](https://github.com/toxicity188/BetterModel/wiki/Nexo-compatibility)
+- [SkinsRestorer](https://github.com/toxicity188/BetterModel/wiki/SkinsRestorer-compatibility)
 
 ## FAQ
 - [General FAQ](https://github.com/toxicity188/BetterModel/wiki/FAQ)
