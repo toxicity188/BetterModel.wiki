@@ -7,6 +7,7 @@ So you can use BM **by just removing MEG, putting BM and relocating your models 
 
 > [!TIP]\
 > Since there are many features shared with MEG, **I strongly suggest you to refer both of BM and MEG wiki.**
+> A plugin depending MEG is not compatible.
 
 ## Major comparison with MEG
 | | ModelEngine | BetterModel |
