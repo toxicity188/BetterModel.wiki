@@ -1,5 +1,5 @@
 ## Install BlockBench
-First, we uses **BlockBench model file (.bbmodel)** to make a model.  
+First, we will use **BlockBench model file (.bbmodel)** to make a model.  
 you can download BlockBench [here](https://www.blockbench.net/downloads).  
 
 > [!TIP]\
