@@ -20,7 +20,7 @@ So you can use BM **by just removing MEG, drag & dropping BM** for most of MEG's
 | Folia support | ❌ | ✅ |
 | Lightweight source code | ❌ | ✅ |
 | Math animation | ❌ | ✅ |
-| per-player animation | ❌ | ✅ |
+| Per-player animation | ❌ | ✅ |
 | Detailed player model limb | ❌ | ✅ |
 | Shaderspack support in player model | ❌ | ✅ |
 
