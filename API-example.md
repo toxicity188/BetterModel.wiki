@@ -165,15 +165,15 @@ BetterModel.registry(entity).ifPresent(EntityTrackerRegistry::close);
 
 #### Update some tracker's display data
 ```java
-EntityTracker tracker = BetterModel.model("demon_knight")
+BetterModel.model("demon_knight")
     .map(r -> r.create(entity, TrackerModifier.DEFAULT, t -> {
         t.update(TrackerUpdateAction.tint(rgb)); //Tint
         t.update(TrackerUpdateAction.enchant(true), bone -> true); //Enchant with predicate
     }))
-    .orElse(null);
-if (tracker != null) {
-    tracker.update(TrackerUpdateAction.brightness(15, 15)); //Brightness
-    tracker.update(TrackerUpdateAction.billboard(Display.Billboard.CENTER), BonePredicate.TRUE); //Billboard with bone predicate
+    .ifPresent(tracker -> tracker.update(TrackerUpdateAction.composite( //Composite
+        TrackerUpdateAction.brightness(15, 15)  //Brightness
+        TrackerUpdateAction.billboard(Display.Billboard.CENTER) //Billboard
+    )));
 }
 ```
 
