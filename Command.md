@@ -7,4 +7,5 @@ BetterModel has some commands.
 /bettermodel undisguise [model] — undisguises self  
 /bettermodel play <model> <animation> — Plays player animation.
 /bettermodel test <model> <animation> [player] [location] — Tests some model's animation to specific player
+/bettermodel version - Checks BetterModel's latest version.
 ```
