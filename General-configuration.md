@@ -2,6 +2,7 @@
 We uses **config.yml** to configure BetterModel.
 ```yaml
 #toggles debug option.
+#toggles debug option.
 debug:
   #hitbox
   hitbox: false
@@ -11,6 +12,10 @@ debug:
   pack: false
   #tracker
   tracker: false
+#toggles indicator option.
+indicator:
+  #progress bar
+  progress_bar: true
 #toggle BetterModel's feature you want
 module:
   #general entity model
@@ -27,8 +32,12 @@ pack:
 metrics: true
 #enables sight-trace culling
 sight-trace: true
+#should merging resource pack with external plugin.
+merge-with-external-resources: true
 #target item material about resource pack
 item: leather_horse_armor
+#item namespace
+item-namespace: bm_models
 #max distance about sending an animation packet
 max-sight: -1
 #min distance about sending an animation packet
@@ -50,7 +59,7 @@ version-check: true
 #default mount controller (walk, fly)
 default-mount-controller: walk
 #keyframe insertion tick time
-lerp-frame-time: 5
+lerp-frame-time: 3
 #toggles canceling player hotbar swap if target player is disguised or in player animation
 cancel-player-model-inventory: false
 #delay of applying hiding player entity
