@@ -15,7 +15,7 @@ So you can use BM **by just removing MEG, drag & dropping BM** for most of MEG's
 | Open source and free license | ❌ | ✅ |
 | Fast update | ❌ | ✅ |
 | Accurate position sync | ❌ | ✅ |
-| Optimized traffic | ❌ | ✅ |
+| Optimized network/CPU cost | ❌ | ✅ |
 | Vanilla-like physics and interaction | ❌ | ✅ |
 | Folia support | ❌ | ✅ |
 | Lightweight source code | ❌ | ✅ |
