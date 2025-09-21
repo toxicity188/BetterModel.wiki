@@ -22,7 +22,6 @@
 - [MythicMobs](https://github.com/toxicity188/BetterModel/wiki/MythicMobs-Compatibility)
 - [Citizens2](https://github.com/toxicity188/BetterModel/wiki/Citizens2-compatibility)
 - [CraftEngine](https://github.com/toxicity188/BetterModel/wiki/CraftEngine-compatibility)
-- [Nexo](https://github.com/toxicity188/BetterModel/wiki/Nexo-compatibility)
 - [SkinsRestorer](https://github.com/toxicity188/BetterModel/wiki/SkinsRestorer-compatibility)
 
 ## FAQ
