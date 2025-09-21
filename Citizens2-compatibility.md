@@ -1,5 +1,5 @@
-## Citizens2 compatibility
-BetterModel supports [Citizens2](https://www.spigotmc.org/resources/citizens.13811/) with some command.
+## [Citizens2](https://www.spigotmc.org/resources/citizens.13811/) compatibility
+BetterModel supports Citizens2 with some command.
 
 ## Sets a model of some NPC
 ```
