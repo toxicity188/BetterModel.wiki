@@ -18,6 +18,7 @@ As I mentioned in [here](https://github.com/toxicity188/BetterModel/wiki/ModelEn
 - bodyrotation
 - lockmodel
 - remapmodel
+- pairmodel (experimental)
 
 #### Targeters
 - modelpart
