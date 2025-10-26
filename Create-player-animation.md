@@ -33,6 +33,7 @@ left leg (pll)
 left foreleg (plfl)
 left item (pli)
 right item (pri)
+cape (cape)
 ```
 These bone tags can be used in **general model too**.  
 > [!TIP]\
