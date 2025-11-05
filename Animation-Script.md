@@ -64,6 +64,16 @@ argument: none
 | nmodel | string |
 | npart | string |
 
+#### brightness
+argument: none
+| metadata key | metadata type |
+| :---: | :---: |
+| part | (optional) string |
+| exact | (optional) boolean |
+| children | (optional) boolean |
+| block | int |
+| sky | int |
+
 ## MythicMobs skills
 ![](https://github.com/user-attachments/assets/3cb350a5-9f0d-4b42-93ee-39e6347b5829)
 * * *
