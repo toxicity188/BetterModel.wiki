@@ -64,7 +64,7 @@ argument: none
 | nmodel | string |
 | npart | string |
 
-#### brightness
+#### Brightness
 argument: none
 | metadata key | metadata type |
 | :---: | :---: |
