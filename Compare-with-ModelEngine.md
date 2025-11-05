@@ -21,7 +21,7 @@ So you can use BM **by just removing MEG, drag & dropping BM** for most of MEG's
 | Lightweight source code | ❌ | ✅ |
 | Math animation | ❌ | ✅ |
 | Per-player animation | ❌ | ✅ |
-| Detailed player model limb | ❌ | ✅ |
+| Modern player model limb | ❌ | ✅ |
 | ik rigging | ❌ | ✅ |
 
 You can refer my report about network cost about two plugin in [here](https://github.com/toxicity188/BetterModel/wiki/Report-about-network-cost-about-two-model-plugin-(ModelEngine,-BetterModel)).
