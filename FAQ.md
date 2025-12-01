@@ -16,3 +16,6 @@ module:
   player-animation: true
 ```
 You can disable it by set **module.model** to false in config.yml
+
+## Where can I find BetterModel's resource pack?
+You can find **plugins/BetterModel/build.zip** by default.
