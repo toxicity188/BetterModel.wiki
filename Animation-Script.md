@@ -1,5 +1,3 @@
-## Animation Script
-
 ![](https://github.com/user-attachments/assets/8b9ce538-632a-4b54-84d7-0e046606f9a5)
 * * *
 We are using **Effects/Instructions** to script animation.
