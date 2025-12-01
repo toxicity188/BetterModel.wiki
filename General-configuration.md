@@ -2,7 +2,6 @@
 We uses **config.yml** to configure BetterModel.
 ```yaml
 #toggles debug option.
-#toggles debug option.
 debug:
   #hitbox
   hitbox: false
@@ -28,6 +27,8 @@ pack:
   generate-modern-model: true
   #generates legacy resource pack (<1.21.3)
   generate-legacy-model: true
+  #should obfuscate this resource pack
+  use-obfuscation: false
 #toggles metrics in bStats (https://bstats.org/plugin/bukkit/BetterModel/24237)
 metrics: true
 #enables sight-trace culling
@@ -66,4 +67,6 @@ cancel-player-model-inventory: false
 player-hide-delay: 3
 #packet bundling size
 packet-bundling-size: 16
+#enable strict loading
+enable-strict-loading: false
 ```
