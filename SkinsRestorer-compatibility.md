@@ -1,5 +1,4 @@
-## [SkinsRestorer](https://modrinth.com/plugin/skinsrestorer) compatibility
-BetterModel supports SkinsRestorer for **player animation**.
+BetterModel supports [SkinsRestorer](https://modrinth.com/plugin/skinsrestorer) for **player animation**.
 
 > [!CAUTION]\
 > This feature is only available with **modern server(>=1.21.4)**
