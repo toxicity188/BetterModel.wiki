@@ -1,4 +1,3 @@
-## Model with player's own skin
 ![](https://github.com/user-attachments/assets/42005349-ff21-4471-8f05-4800468da40f)
 * * *
 As you can see, BetterModel supports **player model with player's own skin without textures**.
