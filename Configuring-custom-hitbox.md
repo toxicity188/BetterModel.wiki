@@ -1,4 +1,3 @@
-## Configuring custom hitbox
 ![](https://github.com/user-attachments/assets/5976ed67-a4d1-4bb4-848c-65789efecb1a)
 * * *
 * **Step 1.** Add one of these bone tag to your group's name or set group's name as **hitbox**.  
