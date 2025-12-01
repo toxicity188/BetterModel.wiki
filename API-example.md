@@ -27,7 +27,12 @@ dependencies {
 #### Snapshot
 ```kotlin
 repositories {
-    maven("https://maven.pkg.github.com/toxicity188/BetterModel")
+    maven("https://maven.pkg.github.com/toxicity188/BetterModel") {
+        credentials {
+            username = YOUR_GITHUB_USERNAME
+            password = YOUR_GITHUB_TOKEN
+        }
+    }
 }
 
 dependencies {
