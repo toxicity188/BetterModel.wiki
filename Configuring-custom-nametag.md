@@ -1,4 +1,3 @@
-## Custom nametag
 ![](https://github.com/user-attachments/assets/9bf8436b-e4cf-4844-8e78-dd0dc1e81247)  
 Just create a group with bone tag **tag_**. 
 
