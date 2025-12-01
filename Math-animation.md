@@ -1,4 +1,3 @@
-## Math animation based on Molang
 ![](https://github.com/user-attachments/assets/60c30fee-e117-49c9-b9f5-112b579696ac)  
 ![](https://github.com/user-attachments/assets/fb4959c1-c9d4-4d7f-84df-f34ce18a2c03)  
 * * *
