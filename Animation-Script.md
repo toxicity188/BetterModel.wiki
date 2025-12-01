@@ -7,7 +7,7 @@ We are using **Effects/Instructions** to script animation.
 * * *
 You have to follow this string format to script.
 ```
-name:optional_argument{metadata_key=metadata_value;new_key=new_value}
+name:optional_argument{metadata_key=metadata_value;another_key=another_value}
 ```
 * * *
 ![](https://github.com/user-attachments/assets/3d31fa78-bd96-4eb9-bd9c-dcac7f60acbe)
