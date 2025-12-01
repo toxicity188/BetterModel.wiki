@@ -1,4 +1,3 @@
-## Configuring bone tag
 You can use **special bone tag** to custom your model.
 
 - [Custom hitbox](https://github.com/toxicity188/BetterModel/wiki/Configuring-custom-hitbox)
