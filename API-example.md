@@ -75,7 +75,7 @@ DummyTracker tracker = BetterModel.model("demon_knight")
     .orElse(null);
 
 DummyTracker skinTracker = BetterModel.limb("steve")
-    .map(r -> r.create(location, player)) //Creates some dummy tracker to this location and player's skin profile.
+    .map(r -> r.create(location, ModelProfile.of(player))) //Creates some dummy tracker to this location and player's skin profile.
     .orElse(null);
 ```
 
