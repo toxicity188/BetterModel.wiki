@@ -1,5 +1,3 @@
-## ViaVersion Support range
-
 #### General model
 | / | ➡️**Server** | |
 | :---: | :---: | :---: |
