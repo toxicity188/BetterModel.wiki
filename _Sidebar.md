@@ -33,6 +33,7 @@
 
 ## Caution
 - [ViaVersion support range](https://github.com/toxicity188/BetterModel/wiki/ViaVersion-support-range)
+- [BlockBench support range](https://github.com/toxicity188/BetterModel/wiki/BlockBench-support-range)
 
 ## API
 - [API example](https://github.com/toxicity188/BetterModel/wiki/API-example)
