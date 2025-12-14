@@ -19,7 +19,7 @@ So you can use BM **by just removing MEG, drag & dropping BM** for most of MEG's
 | Vanilla-like physics and interaction | ❌ | ✅ |
 | Folia support | ❌ | ✅ |
 | Lightweight source code | ❌ | ✅ |
-| Math animation | ❌ | ✅ |
+| Math animation | ⚠️ | ✅ |
 | Per-player animation | ❌ | ✅ |
 | Armor model support in player model | ❌ | ✅ |
 | No external web API usage in player model | ❌ | ✅ |
