@@ -16,7 +16,7 @@ So you can use BM **by just removing MEG, drag & dropping BM** for most of MEG's
 | Fast update | ❌ | ✅ |
 | Accurate position sync | ❌ | ✅ |
 | Optimized network/CPU cost | ❌ | ✅ |
-| Vanilla-like physics and interaction | ❌ | ✅ |
+| Vanilla-like physics and interaction | ⚠️ | ✅ |
 | Folia support | ❌ | ✅ |
 | Lightweight source code | ❌ | ✅ |
 | Math animation | ⚠️ | ✅ |
