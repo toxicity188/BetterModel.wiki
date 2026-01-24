@@ -11,8 +11,9 @@ By supporting existing [MythicMobs mechaincs](https://github.com/toxicity188/Bet
 In most cases, **it’s as easy as removing the old plugin and dropping in BetterModel.**
 
 > [!TIP]\
-> Since there are many features shared with MEG, **I strongly suggest you to refer both of BM and MEG wiki.**  
-> A plugin depending MEG's Java API is not compatible.
+> Since BetterModel shares many core features with MEG, **we strongly recommend consulting both the BetterModel and ModelEngine wikis.**
+> 
+> *Note: Plugins that rely directly on ModelEngine's internal Java API are not currently compatible.*
 
 ## Major comparison with MEG
 | | ModelEngine | BetterModel |
