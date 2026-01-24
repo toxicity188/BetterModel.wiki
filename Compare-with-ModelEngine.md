@@ -19,6 +19,7 @@ In most cases, **it’s as easy as removing the old plugin and dropping in Bette
 | | ModelEngine | BetterModel |
 | --- | :---: | :---: |
 | Open source and free license | ❌ | ✅ |
+| Free snapshot build access | ❌ | ✅ |
 | Fast update | ❌ | ✅ |
 | Accurate position sync | ❌ | ✅ |
 | Optimized network/CPU cost | ❌ | ✅ |
