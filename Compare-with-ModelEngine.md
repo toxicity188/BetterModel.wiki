@@ -22,8 +22,8 @@ So you can use BM **by just removing MEG, drag & dropping BM** for most of MEG's
 | Math animation | ⚠️ | ✅ |
 | Per-player animation | ❌ | ✅ |
 | Armor model support in player model | ❌ | ✅ |
-| No external web API usage in player model | ❌ | ✅ |
+| No MineSkin API usage in player model | ❌ | ✅ |
 | ik rigging | ❌ | ✅ |
-| multi platform | ❌ | ✅ |
+| Fabric support | ❌ | ✅ |
 
 You can refer my report about network cost about two plugin in [here](https://github.com/toxicity188/BetterModel/wiki/Report-about-network-cost-about-two-model-plugin-(ModelEngine,-BetterModel)).
