@@ -1,9 +1,14 @@
 ## Compatibility with ModelEngine assets
+#### Zero Learning Curve
+
 To minimize your learning curve and ensure an effortless transition,  
 BetterModel is designed to strictly follow the mechanics documented in [ModelEngine's wiki](https://git.lumine.io/mythiccraft/model-engine-4/-/wikis/home).  
 
-And I currently trying to migrate MEG's feature like [MythicMobs mechaincs](https://github.com/toxicity188/BetterModel/wiki/MythicMobs-Compatibility) into BM.  
-So you can use BM **by just removing MEG, drag & dropping BM** for most of MEG's assets.
+#### Built for Your Convenience
+
+To ensure you can use BetterModel without any friction, we are replicating the mechanics and configurations you are already used to.  
+By supporting existing [MythicMobs mechaincs](https://github.com/toxicity188/BetterModel/wiki/MythicMobs-Compatibility), BetterModel allows you to migrate your hard work effortlessly.  
+In most cases, **it’s as easy as removing the old plugin and dropping in BetterModel.**
 
 > [!TIP]\
 > Since there are many features shared with MEG, **I strongly suggest you to refer both of BM and MEG wiki.**  
