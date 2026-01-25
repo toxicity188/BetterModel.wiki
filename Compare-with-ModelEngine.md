@@ -28,7 +28,7 @@ In most cases, **it’s as easy as removing the old plugin and dropping in Bette
 | Lightweight source code | ❌ | ✅ |
 | Math animation | ⚠️ | ✅ |
 | Per-player animation | ❌ | ✅ |
-| Armor model support in player model | ❌ | ✅ |
+| Armor/Cape support in player model | ❌ | ✅ |
 | No MineSkin API usage in player model | ❌ | ✅ |
 | ik rigging | ❌ | ✅ |
 | Fabric support | ❌ | ✅ |
