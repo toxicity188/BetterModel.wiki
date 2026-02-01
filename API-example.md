@@ -9,9 +9,9 @@ To use BetterModel's API, you have to know about BM's architecture.
 4. **Tracker** - A tracker of renderer (entity, dummy) -> Schedules render pipeline and sync with world or entity.
 
 ## Repository
-![Maven Central Version](https://img.shields.io/maven-central/v/io.github.toxicity188/bettermodel)  
+![Maven Central Version](https://img.shields.io/maven-central/v/io.github.toxicity188/bettermodel=api)  
 I published BM's API at these repositories.
-- [Maven Central](https://central.sonatype.com/artifact/io.github.toxicity188/bettermodel)
+- [Maven Central](https://central.sonatype.com/artifact/io.github.toxicity188/bettermodel-api)
 - [GitHub Packages](https://github.com/toxicity188/BetterModel/packages/2612087)
 
 #### Release
