@@ -338,11 +338,9 @@ tracker.update(TrackerUpdateAction.enchant(true), bone -> bone.getName().contain
 Control model visibility or behavior based on custom conditions.
 
 ```java
-BetterModel.eventBus().subscribe(platform, CreateEntityTrackerEvent::class.java) { event ->
-    event.tracker().pipeline.viewFilter {
-        !config.usePurpurAfk() || !(it as BukkitPlayer).source().isAfk
-    }
-}
+BetterModel.eventBus().subscribe(platform, CreateEntityTrackerEvent.class, event -> {
+    event.tracker().pipeline.viewFilter(player -> !config.usePurpurAfk() || !((BukkitPlayer) player).source().isAfk());
+})
 ```
 
 ---
