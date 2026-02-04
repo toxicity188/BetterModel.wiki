@@ -365,7 +365,7 @@ tracker.update(TrackerUpdateAction.composite(
 ));
 
 // Apply enchantment glow only to specific bones
-tracker.update(TrackerUpdateAction.enchant(true), bone -> bone.getName().contains("weapon"));
+tracker.update(TrackerUpdateAction.enchant(true), BonePredicate.name("weapon"));
 
 ```
 
