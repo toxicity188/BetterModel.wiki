@@ -1,29 +1,40 @@
-## Architecture
-![0](https://github.com/user-attachments/assets/9ae218ad-8c50-4112-89a1-5c1f3a939713)  
-* * *
-To use BetterModel's API, you have to know about BM's architecture.
+## 🏛️ Architecture
 
-1. **Raw data** - raw data of model file (like .bbmodel)
-2. **Blueprint** - converted data to Minecraft's model file
-3. **Renderer** - A renderer of blueprint (model, limb) -> Creates render pipeline (a tree of model bone)
-4. **Tracker** - A tracker of renderer (entity, dummy) -> Schedules render pipeline and sync with world or entity.
+![](https://github.com/user-attachments/assets/9ae218ad-8c50-4112-89a1-5c1f3a939713)  
 
-## Repository
-![Maven Central Version](https://img.shields.io/maven-central/v/io.github.toxicity188/bettermodel-api)  
-I published BM's API at these repositories.
-- [Maven Central](https://central.sonatype.com/artifact/io.github.toxicity188/bettermodel-api)
-- [GitHub Packages](https://github.com/toxicity188/BetterModel/packages/2612087)
+To effectively utilize the BetterModel API, it is essential to understand the underlying architecture and the lifecycle of a model from file to world instance.
+
+1. **Raw Data**: The source model files (e.g., `.bbmodel`) containing the initial design and geometry.
+2. **Blueprint**: Converted data optimized for Minecraft's model structure, serving as the foundational template.
+3. **Renderer**: A component that processes Blueprints (Models or Limbs) to construct a **Render Pipeline**—a hierarchical tree structure of model bones.
+4. **Tracker**: An active instance (Entity or Dummy) that executes the Render Pipeline's scheduling and ensures real-time synchronization with the game world or a specific entity.
+
+---
+
+## 📦 Repository
+
+The BetterModel API is officially published and can be integrated into your project via the following repositories:
+
+* **Maven Central**: [View on Central Sonatype](https://central.sonatype.com/artifact/io.github.toxicity188/bettermodel-api)
+* **GitHub Packages**: [View on GitHub Packages](https://github.com/toxicity188?tab=packages&repo_name=BetterModel)
+
+<details open>
+<summary>Gradle (Kotlin)</summary>
 
 #### Release
 ```kotlin
 repositories {
     mavenCentral()
+    maven("https://maven.blamejared.com/") // For transitive dependency in bettermodel-fabric
+    maven("https://maven.nucleoid.xyz/") // For transitive dependency in bettermodel-fabric
 }
 
 dependencies {
-    compileOnly("io.github.toxicity188:bettermodel:VERSION")
+    compileOnly("io.github.toxicity188:bettermodel-bukkit-api:VERSION") // bukkit(spigot, paper, etc) api
+    //modApi("io.github.toxicity188:bettermodel-fabric:VERSION") // mod(fabric)
 }
 ```
+
 #### Snapshot
 ```kotlin
 repositories {
@@ -33,164 +44,327 @@ repositories {
             password = YOUR_GITHUB_TOKEN
         }
     }
+    maven("https://maven.blamejared.com/") // For transitive dependency in bettermodel-fabric
+    maven("https://maven.nucleoid.xyz/") // For transitive dependency in bettermodel-fabric
 }
 
 dependencies {
-    compileOnly("io.github.toxicity188:bettermodel:VERSION-SNAPSHOT")
+    compileOnly("io.github.toxicity188:bettermodel-bukkit-api:VERSION-SNAPSHOT") // bukkit(spigot, paper, etc) api
+    //modApi("io.github.toxicity188:bettermodel-fabric:VERSION-SNAPSHOT") // mod(fabric)
+}
+```
+</details>
+
+<details>
+<summary>Gradle (Groovy)</summary>
+
+#### Release
+```groovy
+repositories {
+    mavenCentral()
+    maven 'https://maven.blamejared.com/' // For transitive dependency in bettermodel-fabric
+    maven 'https://maven.nucleoid.xyz/' // For transitive dependency in bettermodel-fabric
+}
+
+dependencies {
+    compileOnly 'io.github.toxicity188:bettermodel-bukkit-api:VERSION' // bukkit(spigot, paper, etc) api
+    //modApi 'io.github.toxicity188:bettermodel-fabric:VERSION' // mod(fabric)
 }
 ```
 
-## API Tester plugin
-You can always see my test plugin at [here](https://github.com/toxicity188/BetterModel/blob/master/test-plugin/src/main/java/kr/toxicity/model/test/RollTester.java).  
-You can also follow my [MythicMobs support](https://github.com/toxicity188/BetterModel/tree/master/core/src/main/kotlin/kr/toxicity/model/compatibility/mythicmobs/mechanic) to refer how BM's API is work.
+#### Snapshot
+```groovy
+repositories {
+    maven {
+        url "https://maven.pkg.github.com/toxicity188/BetterModel"
+        credentials {
+            username = YOUR_GITHUB_USERNAME
+            password = YOUR_GITHUB_TOKEN
+        }
+    }
+    maven 'https://maven.blamejared.com/' // For transitive dependency in bettermodel-fabric
+    maven 'https://maven.nucleoid.xyz/' // For transitive dependency in bettermodel-fabric
+}
 
-## General API usage
+dependencies {
+    compileOnly 'io.github.toxicity188:bettermodel-bukkit-api:VERSION-SNAPSHOT' // bukkit(spigot, paper, etc) api
+    //modApi 'io.github.toxicity188:bettermodel-fabric:VERSION-SNAPSHOT' // mod(fabric)
+}
+```
+</details>
 
-#### Gets some model or limb
-```java
-BetterModel.model("demon_knight"); //A model file in BetterModel/models (for general model with saving)
-BetterModel.limb("steve"); //A model file in BetterModel/players (for player model with no saveing)
+<details>
+<summary>Maven</summary>
 
-BetterModel.modelOrNull("demon_knight"); //general model or null
-BetterModel.limbOrNull("steve"); //player model or null
+#### Release
+```xml
+<repositories>
+    <repository>
+        <id>central</id>
+        <url>https://repo.maven.apache.org/maven2</url>
+    </repository>
+</repositories>
+
+<dependencies>
+    <dependency>
+        <groupId>io.github.toxicity188</groupId>
+        <artifactId>bettermodel-bukkit-api</artifactId>
+        <version>VERSION</version>
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
 ```
 
-#### Creates model
-You can apply some model to specific entity or player.
+#### Snapshot
+```xml
+<repositories>
+    <repository>
+        <id>github</id>
+        <url>https://maven.pkg.github.com/toxicity188/BetterModel</url>
+    </repository>
+</repositories>
+
+<dependencies>
+    <dependency>
+        <groupId>io.github.toxicity188</groupId>
+        <artifactId>bettermodel-api</artifactId>
+        <version>VERSION-SNAPSHOT</version>
+        <scope>provided</scope>
+    </dependency>
+    <dependency>
+        <groupId>io.github.toxicity188</groupId>
+        <artifactId>bettermodel-bukkit-api</artifactId>
+        <version>VERSION-SNAPSHOT</version>
+        <scope>provided</scope>
+    </dependency>
+</dependencies>
+```
+</details>
+
+---
+
+## 📚 Reference & Implementation Examples
+
+If you want to see the BetterModel API in action, we provide a test plugin and official integration examples. These resources will help you understand how to implement complex animations and mechanics.
+
+### 1. Official Test Plugin
+
+For a comprehensive look at how to use the API for movement, rotation, and basic entity handling, check out the **RollTester** source code.
+
+* **Source:** [RollTester.java on GitHub](https://github.com/toxicity188/BetterModel/blob/master/test-plugin/src/main/java/kr/toxicity/model/test/RollTester.java)
+* **Key Insight:** Demonstrates the core lifecycle of a model and manual transformations.
+
+### 2. MythicMobs Integration (Mechanics)
+
+For developers looking to integrate BetterModel with third-party plugins, the **MythicMobs support** module is the best reference.
+
+* **Source:** [MythicMobs Compatibility Directory](https://github.com/toxicity188/BetterModel/tree/master/core/src/main/kotlin/kr/toxicity/model/compatibility/mythicmobs/mechanic)
+* **Key Insight:** Shows how to wrap BetterModel features into high-level mechanics and handle platform-independent logic using Kotlin.
+
+## 📝 Adapter Usage
+To interact with the **BetterModel API**, you must use the appropriate adapter corresponding to your server platform. These adapters ensure seamless compatibility between platform-specific objects and the BetterModel system.
+
+### **Method: `.adapt()**`
+
+Converts platform-specific entities or locations into a format compatible with BetterModel.
+
+| Platform | Syntax | Description |
+| --- | --- | --- |
+| **Bukkit** | `BukkitAdapter.adapt(Object)` | Supports Bukkit `Entity` or `Location` objects. |
+| **Fabric** | `FabricAdapter.adapt(Object)` | Supports Fabric `Entity` objects. |
+
+### **Usage Examples**
+
+**For Bukkit/Spigot/Paper:**
+
 ```java
+// Adapting a Bukkit Entity
+PlatformEntity entity = BukkitAdapter.adapt(bukkitEntity);
+
+// Adapting a Bukkit Location
+PlatformLocation loc = BukkitAdapter.adapt(bukkitLocation);
+
+```
+
+**For Fabric:**
+
+```java
+// Adapting a Fabric Entity
+PlatformEntity entity = FabricAdapter.adapt(fabricEntity);
+
+```
+## 1. Creating Trackers
+
+A **Tracker** represents an active instance of a model in the world.
+
+### **Entity Tracker**
+
+Attaches a model to an existing entity.
+
+```java
+// Simple Get or Create
 EntityTracker tracker = BetterModel.model("demon_knight")
-    .map(r -> r.getOrCreate(entity)) //Gets or creates entity tracker by this renderer to some entity.
-    .orElse(null);
-```
-```java
-EntityTracker tracker = BetterModel.model("demon_knight")
-    .map(r -> r.create(entity, TrackerModifier.DEFAULT, t -> t.update(TrackerUpdateAction.tint(0x0026FF)))) //Creates entity tracker with pre-spawn task.
-    .orElse(null);
-```
-Also, you can create some model to dummy.
-
-```java
-DummyTracker tracker = BetterModel.model("demon_knight")
-    .map(r -> r.create(location)) //Creates some dummy tracker to this location.
+    .map(r -> r.getOrCreate(entity))
     .orElse(null);
 
-DummyTracker skinTracker = BetterModel.limb("steve")
-    .map(r -> r.create(location, ModelProfile.of(player))) //Creates some dummy tracker to this location and player's skin profile.
+// Create with pre-spawn configuration (e.g., setting a tint)
+EntityTracker customTracker = BetterModel.model("demon_knight")
+    .map(r -> r.create(entity, TrackerModifier.DEFAULT, t -> 
+        t.update(TrackerUpdateAction.tint(0x0026FF))
+    ))
     .orElse(null);
+
 ```
 
-#### Gets entity tracker's registry
-```java
-BetterModel.registry(uuid); //Gets optional registry from some uuid
-BetterModel.registry(entity); //Gets optional registry from some entity if entity has model data.
-``` 
+### **Dummy Tracker**
 
-#### Checks some entity is hitbox entity
+Spawns a model at a specific location without being tied to a living entity.
+
+```java
+// Spawn a model at a location
+DummyTracker dummy = BetterModel.model("demon_knight")
+    .map(r -> r.create(location))
+    .orElse(null);
+
+// Spawn a player limb with a specific skin profile
+DummyTracker skinDummy = BetterModel.limb("steve")
+    .map(r -> r.create(location, ModelProfile.of(player)))
+    .orElse(null);
+
+```
+
+---
+
+## 2. Registry & Hitbox Management
+
+Every entity with an active model is managed via a **Registry**.
+
+* **Accessing Registry**: Use `BetterModel.registry(uuid)` or `BetterModel.registry(entity)` to get the model data associated with an entity.
+* **Hitbox Interaction**:
+
 ```java
 if (entity instanceof HitBox hitbox) {
-    Entity source = hitbox.source(); //Gets source entity
-    EntityTrackerRegistry source = hitbox.registry().orElse(null); //Gets source entity's registry
+    Entity source = hitbox.source(); // The base entity owning the hitbox
+    EntityTrackerRegistry reg = hitbox.registry().orElse(null);
 }
+
 ```
 
-#### Runs animation
+---
+
+## 5. Animation & Bone Control
+
+### **Playing Animations**
+
 ```java
-BetterModel.registry(entity) //Gets tracker registry.
-    .map(reg -> reg.tracker("model")) //Gets tracker by it's name
-    .ifPresent(tracker -> tracker.animate("animation_name", AnimationModifier.DEFAULT_WITH_PLAY_ONCE, () -> { 
-        //Do stuff when this animation is being removed.
-    });
-});
+BetterModel.registry(entity)
+    .map(reg -> reg.tracker("model"))
+    .ifPresent(tracker -> tracker.animate("attack_pose", AnimationModifier.DEFAULT_WITH_PLAY_ONCE, () -> { 
+        // Logic to execute after animation finishes
+    }));
+
 ```
 
-#### Gets bone
+### **Bone Positioning**
+
+You can calculate the exact world position of a specific bone (e.g., for particle effects at the tip of a sword).
+
 ```java
-RenderedBone bone = BetterModel.registry(entity) //Gets tracker registry.
-    .map(reg -> reg.tracker("model")) //Gets tracker by it's name
-    .map(tracker -> tracker.bone("bone_name")) //Searches bone by it's raw name.
+Vector3f relativePos = BetterModel.registry(entity)
+    .map(reg -> reg.tracker("model"))
+    .map(tracker -> tracker.bone("right_hand"))
+    .map(HitBoxSource::hitBoxPosition)
     .orElse(null);
-```
 
-#### Gets bone's world position
-```java
-Vector3f wpos = BetterModel.registry(entity) //Gets tracker registry.
-    .map(reg -> reg.tracker("model")) //Gets tracker by it's name
-    .map(tracker -> tracker.bone("bone_name")) //Searches bone by it's raw name.
-    .map(HitBoxSource::hitBoxPosition) //Gets bone's world relative position.
-    .orElse(null);
-if (wpos == null) return;
-Location finalLocation = entity.getLocation().add(wpos.x, wpos.y, wpos.z) //Final bone's world position = base entity's location + bone's position
-```
-
-#### Gets bone's currently played animation
-```java
-RunningAnimation runningAnimation = BetterModel.registry(entity) //Gets tracker registry.
-    .map(reg -> reg.tracker("model")) //Gets tracker by it's name
-    .map(tracker -> tracker.bone("bone_name")) //Searches bone by it's raw name.
-    .map(RenderedBone::runningAnimation) //Gets running animation.
-    .orElse(null);
-```
-
-#### Hide/Show some model tracker
-```java
-BetterModel.registry(entity) //Gets tracker registry.
-    .map(reg -> reg.tracker("model")) //Gets tracker by it's name
-    .ifPresent(tracker -> {
-        boolean hideSuccess = tracker.hide(player); //Hide
-        boolean showSuccess = tracker.show(player); //Show
-    });
-```
-#### Gets animation's length
-```java
-BetterModel.limb("steve") //Gets model first
-    .flatMap(r -> r.animation("roll")) //Flat map to optional animation
-    .map(BlueprintAnimation::length) //Gets animation's length second
-    .orElse(0F) //Null value
-```
-
-#### Add view/spawn/hide filter
-```java
-@EventHandler
-public void spawn(CreateTrackerEvent event) {
-    event.tracker().getPipeline().viewFilter(player -> !player.isAfk()) //Prevents sending animation packet when player is AFK
+if (relativePos != null) {
+    // Final World Position = Entity Location + Bone Relative Position
+    Location boneLocation = entity.getLocation().add(relativePos.x, relativePos.y, relativePos.z);
 }
+
 ```
 
-#### Removes some tracker
-```java
-BetterModel.registry(entity) //Gets tracker registry.
-    .map(reg -> reg.tracker("model")) //Gets tracker by it's name
-    .ifPresent(Tracker::close);
-```
+### **Per-Player Animation (Visibility Control)**
 
-#### Removes all tracker of some entity
-```java
-BetterModel.registry(entity).ifPresent(EntityTrackerRegistry::close);
-```
+BetterModel supports triggering animations that are visible only to a specific player. This is particularly useful for personalized feedback, cutscenes, or UI-oriented 3D models.
 
-#### Update some tracker's display data
 ```java
-BetterModel.model("demon_knight")
-    .map(r -> r.create(entity, TrackerModifier.DEFAULT, t -> {
-        t.update(TrackerUpdateAction.tint(rgb)); //Tint
-        t.update(TrackerUpdateAction.enchant(true), bone -> true); //Enchant with predicate
-    }))
-    .ifPresent(tracker -> tracker.update(TrackerUpdateAction.composite( //Composite
-        TrackerUpdateAction.brightness(15, 15)  //Brightness
-        TrackerUpdateAction.billboard(Display.Billboard.CENTER) //Billboard
-    )));
-}
-```
-
-#### Animate animation per specific player
-```java
-//Creates animation modifier
+// 1. Build an AnimationModifier to define target player and playback type
 AnimationModifier modifier = AnimationModifier.builder()
-    .player(player) //Sets target player
+    .player(player) // The animation will only be visible to this player
     .type(AnimationIterator.Type.PLAY_ONCE)
-    .build()
+    .build();
 
-BetterModel.registry(entity) //Gets tracker registry.
-    .map(reg -> reg.tracker("model")) //Gets tracker by it's name
+// 2. Apply the animation with the modifier
+BetterModel.registry(entity)
+    .map(reg -> reg.tracker("model"))
     .ifPresent(tracker -> tracker.animate("animation_name", modifier));
+
+```
+
+### **Retrieving Animation Metadata**
+
+You can access metadata directly from the model's blueprint without spawning an entity. This is particularly useful for synchronizing server-side tasks, cooldowns, or sound effects with the precise duration of an animation.
+
+```java
+// Retrieving the length (in seconds/ticks) of a specific animation
+float animationLength = BetterModel.limb("steve") // 1. Retrieve the model/limb
+    .flatMap(r -> r.animation("roll"))            // 2. Access a specific animation by name
+    .map(BlueprintAnimation::length)              // 3. Get the duration (length)
+    .orElse(0F);                                  // 4. Default value if not found
+
+```
+
+---
+
+## 3. Advanced Customization & Logic
+
+### **Visual Updates (Tint, Enchant, Billboard)**
+
+Apply visual modifications dynamically using `TrackerUpdateAction`.
+
+```java
+tracker.update(TrackerUpdateAction.composite(
+    TrackerUpdateAction.brightness(15, 15),
+    TrackerUpdateAction.billboard(Display.Billboard.CENTER)
+));
+
+// Apply enchantment glow only to specific bones
+tracker.update(TrackerUpdateAction.enchant(true), bone -> bone.getName().contains("weapon"));
+
+```
+
+### **Pipeline Filters**
+
+Control model visibility or behavior based on custom conditions.
+
+```java
+BetterModel.eventBus().subscribe(platform, CreateEntityTrackerEvent::class.java) { event ->
+    event.tracker().pipeline.viewFilter {
+        !config.usePurpurAfk() || !(it as BukkitPlayer).source().isAfk
+    }
+}
+```
+
+---
+
+## 4. Cleanup & Lifecycle
+
+Properly managing the lifecycle of a tracker is crucial. Closing a tracker is not just about preventing memory leaks; it is the **definitive way to stop all model scheduling and physically remove the model from the world.**
+
+When you invoke the `.close()` method:
+
+* **Task Termination:** All scheduled tasks, including animation updates, transformation syncs, and logic processors, are immediately terminated.
+* **World Cleanup:** All display entities and hitboxes associated with the tracker are despawned from the world.
+* **Resource Release:** Memory and CPU cycles used for calculations are freed.
+
+> [!CAUTION]
+> Failing to close trackers properly can lead to "ghost" models persisting in the world and orphaned scheduling tasks that consume significant server resources.
+
+```java
+// Close a specific tracker
+tracker.close();
+
+// Close all trackers associated with an entity
+BetterModel.registry(entity).ifPresent(EntityTrackerRegistry::close);
+
 ```
