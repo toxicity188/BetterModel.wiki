@@ -193,6 +193,42 @@ PlatformLocation loc = BukkitAdapter.adapt(bukkitLocation);
 PlatformEntity entity = FabricAdapter.adapt(fabricEntity);
 
 ```
+
+---
+
+## 🚀 Platform Entry Points
+
+To access the core features and management systems of BetterModel, you must use the entry point specific to your server platform. These classes provide the singleton instance required to interact with the platform-independent API.
+
+### **Method: `.platform()**`
+
+Retrieves the core platform instance for the respective environment.
+
+| Platform | Syntax | Description |
+| --- | --- | --- |
+| **Bukkit** | `BetterModelBukkit.platform()` | Accesses the BetterModel instance for Bukkit/Spigot/Paper. |
+| **Fabric** | `BetterModelFabric.platform()` | Accesses the BetterModel instance for the Fabric loader. |
+
+### **Usage Examples**
+
+**For Bukkit/Spigot/Paper:**
+
+```java
+// Accessing the Bukkit platform instance
+BetterModelBukkit platform = BetterModelBukkit.platform();
+
+```
+
+**For Fabric:**
+
+```java
+// Accessing the Fabric platform instance
+BetterModelFabric platform = BetterModelFabric.platform();
+
+```
+
+---
+
 ## 1. Creating Trackers
 
 A **Tracker** represents an active instance of a model in the world.
@@ -340,7 +376,7 @@ Control model visibility or behavior based on custom conditions.
 ```java
 BetterModel.eventBus().subscribe(platform, CreateEntityTrackerEvent.class, event -> {
     event.tracker().pipeline.viewFilter(player -> !config.usePurpurAfk() || !((BukkitPlayer) player).source().isAfk());
-})
+});
 ```
 
 ---
