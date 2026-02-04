@@ -375,7 +375,7 @@ Control model visibility or behavior based on custom conditions.
 
 ```java
 BetterModel.eventBus().subscribe(platform, CreateEntityTrackerEvent.class, event -> {
-    event.tracker().pipeline.viewFilter(player -> !config.usePurpurAfk() || !((BukkitPlayer) player).source().isAfk());
+    event.tracker().getPipeline().viewFilter(player -> !config.usePurpurAfk() || !((BukkitPlayer) player).source().isAfk());
 });
 ```
 
