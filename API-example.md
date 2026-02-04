@@ -325,7 +325,7 @@ Apply visual modifications dynamically using `TrackerUpdateAction`.
 ```java
 tracker.update(TrackerUpdateAction.composite(
     TrackerUpdateAction.brightness(15, 15),
-    TrackerUpdateAction.billboard(Display.Billboard.CENTER)
+    TrackerUpdateAction.billboard(PlatformBillboard.CENTER)
 ));
 
 // Apply enchantment glow only to specific bones
