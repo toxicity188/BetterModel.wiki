@@ -12,7 +12,7 @@ First, you should generate your model as **Generic model**.
 You can create your own model by using **Cube**.
 
 > [!TIP]\
-> ⚠️ Mesh is not supported.  
+> ⚠️ Mesh requires at least `>=3.0.0` of **BetterModel** and `>=26.1` of **Minecraft client**.  
 > ⚠️ If your client version is **1.21.3 or less**, cube rotation will be limited. (-45, -22.5, 0, 22.5, 45 degrees with only one axis)  
 > 💡 If your client version is **1.21.4 or more**, cube with any rotation can be rendered.
 
