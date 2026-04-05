@@ -14,10 +14,12 @@
 | Cube | ✅ |
 | Locator | ✅ |
 | Null object | ✅ |
-| Mesh | ❌ |
+| Mesh | ⚠️ |
 | Billboard | ❌ |
 | Spline | ❌ |
 | Armature | ❌ |
+
+* ⚠️ There's some limit about implementation. (like texture UV)
 
 ## Animation
 
