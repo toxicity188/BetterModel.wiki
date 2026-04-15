@@ -171,7 +171,7 @@ Converts platform-specific entities or locations into a format compatible with B
 | Platform | Syntax | Description |
 | --- | --- | --- |
 | **Bukkit** | `BukkitAdapter.adapt(Object)` | Supports Bukkit `Entity` or `Location` objects. |
-| **Fabric** | `FabricAdapter.adapt(Object)` | Supports Fabric `Entity` objects. |
+| **Mod** | `ModAdapter.adapt(Object)` | Supports Mod `Entity` objects. |
 
 ### **Usage Examples**
 
@@ -186,11 +186,11 @@ PlatformLocation loc = BukkitAdapter.adapt(bukkitLocation);
 
 ```
 
-**For Fabric:**
+**For Mod:**
 
 ```java
-// Adapting a Fabric Entity
-PlatformEntity entity = FabricAdapter.adapt(fabricEntity);
+// Adapting a ModEntity
+PlatformEntity entity = ModAdapter.adapt(modEntity);
 
 ```
 
@@ -207,7 +207,7 @@ Retrieves the core platform instance for the respective environment.
 | Platform | Syntax | Description |
 | --- | --- | --- |
 | **Bukkit** | `BetterModelBukkit.platform()` | Accesses the BetterModel instance for Bukkit/Spigot/Paper. |
-| **Fabric** | `BetterModelFabric.platform()` | Accesses the BetterModel instance for the Fabric loader. |
+| **Mod** | `BetterModelMod.platform()` | Accesses the BetterModel instance for the Mod loader. |
 
 ### **Usage Examples**
 
@@ -219,11 +219,11 @@ BetterModelBukkit platform = BetterModelBukkit.platform();
 
 ```
 
-**For Fabric:**
+**For Mod:**
 
 ```java
-// Accessing the Fabric platform instance
-BetterModelFabric platform = BetterModelFabric.platform();
+// Accessing the Mod platform instance
+BetterModelMod platform = BetterModelMod.platform();
 
 ```
 
