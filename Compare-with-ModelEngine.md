@@ -24,7 +24,7 @@ In most cases, **it’s as easy as removing the old plugin and dropping in Bette
 | Accurate position sync | ❌ | ✅ |
 | Optimized network/CPU cost | ❌ | ✅ |
 | Vanilla-like physics and interaction | ⚠️ | ✅ |
-| Folia support | ❌ | ✅ |
+| Mesh element support | ❌ | ✅ |
 | Lightweight source code | ❌ | ✅ |
 | Math animation | ⚠️ | ✅ |
 | Per-player animation | ❌ | ✅ |
