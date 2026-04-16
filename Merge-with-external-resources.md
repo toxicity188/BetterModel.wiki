@@ -4,4 +4,4 @@ Since there's some frequently asked question about merging, I want to notice abo
 - [ItemsAdder](https://github.com/toxicity188/BetterModel/wiki/Merge-with-ItemsAdder)
 - [Nexo](https://github.com/toxicity188/BetterModel/wiki/Merge-with-Nexo)
 
-My recommendation is **CraftEngine**.
+My recommendation for resource management is **CraftEngine**.
