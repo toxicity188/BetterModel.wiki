@@ -1,4 +1,4 @@
-![](https://github.com/user-attachments/assets/64c82d2a-6a79-4cf7-8ebf-c582166f9537) 
+<img width="640" height="320" alt="bettermodel_preview" src="https://github.com/user-attachments/assets/ecd13a35-e897-44c2-b12f-8d465f33dab5" />
 
 [![](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/modrinth_vector.svg)](https://modrinth.com/plugin/bettermodel)
 [![](https://cdn.jsdelivr.net/npm/@intergrav/devins-badges@3/assets/cozy/available/hangar_vector.svg)](https://hangar.papermc.io/toxicity188/BetterModel)
