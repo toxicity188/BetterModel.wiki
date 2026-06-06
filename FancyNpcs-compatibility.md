@@ -1,1 +1,1 @@
-FancyNpcs supports BetterModel by using [custom model addon](https://modrinth.com/plugin/fancynpcscustommodels).
+[FancyNpcs](https://github.com/FancyInnovations/FancyPlugins) supports BetterModel by using [custom model addon](https://modrinth.com/plugin/fancynpcscustommodels).
