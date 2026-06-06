@@ -1,4 +1,4 @@
-## Plugin info
+## Default infomation
 - [General configuration](https://github.com/toxicity188/BetterModel/wiki/General-configuration)
 - [Command](https://github.com/toxicity188/BetterModel/wiki/Command)
 - [Compare with ModelEngine](https://github.com/toxicity188/BetterModel/wiki/Compare-with-ModelEngine)
