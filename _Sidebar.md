@@ -5,7 +5,7 @@
 
 ## General usage
 
-#### Model tutorial
+### Model tutorial
 - [Create model](https://github.com/toxicity188/BetterModel/wiki/Create-your-own-model-using-BlockBench)  
   - [Template texture](https://github.com/toxicity188/BetterModel/wiki/Template-texture)
 - [Animating model](https://github.com/toxicity188/BetterModel/wiki/Animating-your-own-model)  
@@ -18,11 +18,15 @@
   - [Custom shadow](https://github.com/toxicity188/BetterModel/wiki/Configuring-custom-shadow)
 - [Create player animation](https://github.com/toxicity188/BetterModel/wiki/Create-player-animation)  
 
-#### Compatibility
+### Compatibility
+#### From BM
 - [MythicMobs](https://github.com/toxicity188/BetterModel/wiki/MythicMobs-Compatibility)
 - [Citizens2](https://github.com/toxicity188/BetterModel/wiki/Citizens2-compatibility)
-- [CraftEngine](https://github.com/toxicity188/BetterModel/wiki/CraftEngine-compatibility)
 - [SkinsRestorer](https://github.com/toxicity188/BetterModel/wiki/SkinsRestorer-compatibility)
+
+#### To BM
+- [CraftEngine](https://github.com/toxicity188/BetterModel/wiki/CraftEngine-compatibility)
+- [FancyNpcs](https://github.com/toxicity188/BetterModel/wiki/FancyNpcs-compatibility)
 
 ## FAQ
 - [General FAQ](https://github.com/toxicity188/BetterModel/wiki/FAQ)
