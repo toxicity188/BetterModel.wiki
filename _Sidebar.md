@@ -32,6 +32,7 @@
 - [General FAQ](https://github.com/toxicity188/BetterModel/wiki/FAQ)
 - [Merge with external resources](https://github.com/toxicity188/BetterModel/wiki/Merge-with-external-resources)
   - [CraftEngine](https://github.com/toxicity188/BetterModel/wiki/Merge-with-CraftEngine)
+  - [Oraxen](https://github.com/toxicity188/BetterModel/wiki/Merge-with-Oraxen)
   - [ItemsAdder](https://github.com/toxicity188/BetterModel/wiki/Merge-with-ItemsAdder)
   - [Nexo](https://github.com/toxicity188/BetterModel/wiki/Merge-with-Nexo)
 
