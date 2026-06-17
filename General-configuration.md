@@ -1,4 +1,3 @@
-## General configuration
 We uses **config.yml** to configure BetterModel.
 ```yaml
 # BetterModel Configuration
