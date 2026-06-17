@@ -1,4 +1,3 @@
-## General command
 BetterModel has some commands.
 ```
 /bettermodel reload — Reloads this plugin.  
