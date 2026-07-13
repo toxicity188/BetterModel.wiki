@@ -1,10 +1,6 @@
 ![](https://github.com/user-attachments/assets/42005349-ff21-4471-8f05-4800468da40f)
 * * *
-As you can see, BetterModel supports **player model with player's own skin without textures**.
-
-> [!CAUTION]\
-> ViaVersion is not supported between <=1.21.3 server/client and >=1.21.4 server/client.  
-> Check [ViaVersion support range](https://github.com/toxicity188/BetterModel/wiki/ViaVersion-support-range) to use player limb in your server.  
+As you can see, BetterModel supports **player model with player's own skin without textures**.  
 
 ## Make your animation
 * **Step 1**. Go to plugins/BetterModel/**players** folder
