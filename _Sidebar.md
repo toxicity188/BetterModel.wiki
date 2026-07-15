@@ -29,6 +29,8 @@
 - [CraftEngine](https://github.com/toxicity188/BetterModel/wiki/CraftEngine-compatibility)
 - [FancyNpcs](https://github.com/toxicity188/BetterModel/wiki/FancyNpcs-compatibility)
 
+#### [Addons](https://github.com/toxicity188/BetterModel/wiki/Useful-addons)
+
 ## FAQ
 - [General FAQ](https://github.com/toxicity188/BetterModel/wiki/FAQ)
 - [Merge with external resources](https://github.com/toxicity188/BetterModel/wiki/Merge-with-external-resources)
