@@ -309,7 +309,7 @@ You can calculate the exact world position of a specific bone (e.g., for particl
 Vector3f relativePos = BetterModel.registry(entity)
     .map(reg -> reg.tracker("model"))
     .map(tracker -> tracker.bone("right_hand"))
-    .map(HitBoxSource::hitBoxPosition)
+    .map(RenderedBone::hitBoxPosition)
     .orElse(null);
 
 if (relativePos != null) {
