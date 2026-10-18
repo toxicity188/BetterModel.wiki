@@ -18,6 +18,7 @@
 | Billboard | ❌ |
 | Spline | ❌ |
 | Armature | ❌ |
+| Bounding box | ✅ |
 
 * ⚠️ There's some limit about implementation. (like texture UV)
 
