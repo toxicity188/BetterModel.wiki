@@ -11,7 +11,7 @@
   - [Glow part](https://github.com/toxicity188/BetterModel/wiki/Glow-part)
 - [Animating model](https://github.com/toxicity188/BetterModel/wiki/Animating-your-own-model)  
   - [Math animation](https://github.com/toxicity188/BetterModel/wiki/Math-animation)  
-    - [Supported Molang queries](https://github.com/toxicity188/BetterModel/wiki/Supported-Molang-Queries)
+    - [Supported Molang queries](https://github.com/toxicity188/BetterModel/wiki/Supported-Molang-queries)
   - [Per-player animation](https://github.com/toxicity188/BetterModel/wiki/Per%E2%80%90player-animation)
   - [Animation script](https://github.com/toxicity188/BetterModel/wiki/Animation-Script)
 - [Configuring bone tag](https://github.com/toxicity188/BetterModel/wiki/Configuring-bone-tag)
