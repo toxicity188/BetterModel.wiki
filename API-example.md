@@ -25,7 +25,7 @@ The BetterModel API is officially published and can be integrated into your proj
 ```kotlin
 repositories {
     mavenCentral()
-    maven("https://maven.blamejared.com/") // For transitive dependency in bettermodel-fabric
+    maven("https://repo.redlance.org/public/") // For transitive dependency in bettermodel-fabric
     maven("https://maven.nucleoid.xyz/") // For transitive dependency in bettermodel-fabric
 }
 
@@ -44,7 +44,7 @@ repositories {
             password = YOUR_GITHUB_TOKEN
         }
     }
-    maven("https://maven.blamejared.com/") // For transitive dependency in bettermodel-fabric
+    maven("https://repo.redlance.org/public/") // For transitive dependency in bettermodel-fabric
     maven("https://maven.nucleoid.xyz/") // For transitive dependency in bettermodel-fabric
 }
 
