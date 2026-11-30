@@ -9,7 +9,7 @@
 - [Create model](https://github.com/toxicity188/BetterModel/wiki/Create-your-own-model-using-BlockBench)  
   - [Template texture](https://github.com/toxicity188/BetterModel/wiki/Template-texture)
   - [Texture variation](https://github.com/toxicity188/BetterModel/wiki/Texture-variation)
-  - [Glow part](https://github.com/toxicity188/BetterModel/wiki/Glow-part)
+  - [Light emission](https://github.com/toxicity188/BetterModel/wiki/Light-emission)
 - [Animating model](https://github.com/toxicity188/BetterModel/wiki/Animating-your-own-model)  
   - [Math animation](https://github.com/toxicity188/BetterModel/wiki/Math-animation)  
     - [Supported Molang queries](https://github.com/toxicity188/BetterModel/wiki/Supported-Molang-queries)
