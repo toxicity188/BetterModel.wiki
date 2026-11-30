@@ -1,5 +1,7 @@
 ![](https://github.com/user-attachments/assets/274b62b0-5bd7-493c-8737-4a6e5093e2ba)
 
+---
+
 Inverse kinematics (IK) lets you animate a hand, foot, or tail by moving a control point. BetterModel adjusts the bones in the chain so the end follows that point. For example, moving a hand control makes the shoulder and elbow adjust to the new wrist position.
 
 BetterModel **3.6.0** added support for **IK Pole** and **Lock IK Target Rotation**. [Changelog](https://github.com/toxicity188/BetterModel/blob/4128f2cea38e06690626d8b81afedad014af525f/changelog/3.6.0.md)
