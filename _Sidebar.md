@@ -15,6 +15,7 @@
     - [Supported Molang queries](https://github.com/toxicity188/BetterModel/wiki/Supported-Molang-queries)
   - [Per-player animation](https://github.com/toxicity188/BetterModel/wiki/Per%E2%80%90player-animation)
   - [Animation script](https://github.com/toxicity188/BetterModel/wiki/Animation-Script)
+  - [IK rigging](https://github.com/toxicity188/BetterModel/wiki/IK-rigging)
 - [Configuring bone tag](https://github.com/toxicity188/BetterModel/wiki/Configuring-bone-tag)
   - [Custom hitbox](https://github.com/toxicity188/BetterModel/wiki/Configuring-custom-hitbox)
   - [Custom nametag](https://github.com/toxicity188/BetterModel/wiki/Configuring-custom-nametag)
