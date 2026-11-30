@@ -1,5 +1,3 @@
-# 🎨 Dynamic Textures
-
 Give a model seasonal skins, change its eye color during an animation, or randomize its appearance when it spawns. A single bone can use several texture groups at once.
 
 ![](https://github.com/user-attachments/assets/1312a46c-379f-4613-a168-a783d1932197)
